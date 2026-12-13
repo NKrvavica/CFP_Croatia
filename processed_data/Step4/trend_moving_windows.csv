@@ -1,0 +1,545 @@
+location,region,centre,LMF,tau_condS
+Umag,Istria,1976.0,4.215,0.119
+Umag,Istria,1977.0,4.201,0.122
+Umag,Istria,1978.0,4.317,0.113
+Umag,Istria,1979.0,4.223,0.131
+Umag,Istria,1980.0,4.213,0.097
+Umag,Istria,1981.0,4.167,0.102
+Umag,Istria,1982.0,4.513,0.102
+Umag,Istria,1983.0,4.314,0.098
+Umag,Istria,1984.0,4.269,0.106
+Umag,Istria,1985.0,4.305,0.089
+Umag,Istria,1986.0,4.379,0.093
+Umag,Istria,1987.0,4.431,0.075
+Umag,Istria,1988.0,4.277,0.083
+Umag,Istria,1989.0,4.292,0.082
+Umag,Istria,1990.0,4.264,0.099
+Umag,Istria,1991.0,4.241,0.105
+Umag,Istria,1992.0,4.308,0.088
+Umag,Istria,1993.0,4.35,0.102
+Umag,Istria,1994.0,4.241,0.115
+Umag,Istria,1995.0,4.415,0.124
+Umag,Istria,1996.0,4.435,0.145
+Umag,Istria,1997.0,4.468,0.125
+Umag,Istria,1998.0,4.358,0.136
+Umag,Istria,1999.0,4.361,0.14
+Umag,Istria,2000.0,4.415,0.158
+Umag,Istria,2001.0,4.459,0.181
+Umag,Istria,2002.0,4.671,0.153
+Umag,Istria,2003.0,4.707,0.149
+Umag,Istria,2004.0,4.623,0.152
+Umag,Istria,2005.0,4.797,0.196
+Umag,Istria,2006.0,4.834,0.22
+Umag,Istria,2007.0,4.87,0.233
+Umag,Istria,2008.0,4.818,0.208
+Umag,Istria,2009.0,5.003,0.215
+Rovinj,Istria,1976.0,4.477,0.109
+Rovinj,Istria,1977.0,4.326,0.105
+Rovinj,Istria,1978.0,4.327,0.114
+Rovinj,Istria,1979.0,4.439,0.142
+Rovinj,Istria,1980.0,4.257,0.121
+Rovinj,Istria,1981.0,4.293,0.129
+Rovinj,Istria,1982.0,4.746,0.1
+Rovinj,Istria,1983.0,4.517,0.125
+Rovinj,Istria,1984.0,4.668,0.104
+Rovinj,Istria,1985.0,4.698,0.095
+Rovinj,Istria,1986.0,4.825,0.102
+Rovinj,Istria,1987.0,4.872,0.094
+Rovinj,Istria,1988.0,4.641,0.122
+Rovinj,Istria,1989.0,4.727,0.105
+Rovinj,Istria,1990.0,4.805,0.104
+Rovinj,Istria,1991.0,4.873,0.109
+Rovinj,Istria,1992.0,4.727,0.125
+Rovinj,Istria,1993.0,4.825,0.125
+Rovinj,Istria,1994.0,4.873,0.127
+Rovinj,Istria,1995.0,4.912,0.145
+Rovinj,Istria,1996.0,5.135,0.146
+Rovinj,Istria,1997.0,4.912,0.154
+Rovinj,Istria,1998.0,4.864,0.166
+Rovinj,Istria,1999.0,4.872,0.156
+Rovinj,Istria,2000.0,4.921,0.16
+Rovinj,Istria,2001.0,5.028,0.166
+Rovinj,Istria,2002.0,5.081,0.151
+Rovinj,Istria,2003.0,5.025,0.139
+Rovinj,Istria,2004.0,4.815,0.153
+Rovinj,Istria,2005.0,5.026,0.178
+Rovinj,Istria,2006.0,5.118,0.186
+Rovinj,Istria,2007.0,5.109,0.206
+Rovinj,Istria,2008.0,4.962,0.214
+Rovinj,Istria,2009.0,5.09,0.19
+Pula,Istria,1976.0,4.387,0.096
+Pula,Istria,1977.0,4.382,0.097
+Pula,Istria,1978.0,4.481,0.119
+Pula,Istria,1979.0,4.57,0.123
+Pula,Istria,1980.0,4.586,0.092
+Pula,Istria,1981.0,4.634,0.093
+Pula,Istria,1982.0,4.843,0.106
+Pula,Istria,1983.0,4.871,0.099
+Pula,Istria,1984.0,4.761,0.114
+Pula,Istria,1985.0,4.834,0.092
+Pula,Istria,1986.0,4.916,0.087
+Pula,Istria,1987.0,4.798,0.096
+Pula,Istria,1988.0,4.715,0.119
+Pula,Istria,1989.0,4.78,0.111
+Pula,Istria,1990.0,4.817,0.093
+Pula,Istria,1991.0,4.852,0.088
+Pula,Istria,1992.0,4.852,0.087
+Pula,Istria,1993.0,4.907,0.103
+Pula,Istria,1994.0,4.971,0.118
+Pula,Istria,1995.0,5.183,0.127
+Pula,Istria,1996.0,5.246,0.125
+Pula,Istria,1997.0,5.413,0.13
+Pula,Istria,1998.0,5.266,0.129
+Pula,Istria,1999.0,5.287,0.129
+Pula,Istria,2000.0,5.306,0.134
+Pula,Istria,2001.0,5.333,0.141
+Pula,Istria,2002.0,5.307,0.134
+Pula,Istria,2003.0,5.169,0.105
+Pula,Istria,2004.0,5.196,0.106
+Pula,Istria,2005.0,5.326,0.14
+Pula,Istria,2006.0,5.287,0.168
+Pula,Istria,2007.0,5.344,0.158
+Pula,Istria,2008.0,5.225,0.156
+Pula,Istria,2009.0,5.262,0.148
+Rijeka,Kvarner,1976.0,4.816,0.12
+Rijeka,Kvarner,1977.0,4.853,0.107
+Rijeka,Kvarner,1978.0,4.999,0.09
+Rijeka,Kvarner,1979.0,4.798,0.114
+Rijeka,Kvarner,1980.0,4.824,0.095
+Rijeka,Kvarner,1981.0,5.035,0.124
+Rijeka,Kvarner,1982.0,5.156,0.123
+Rijeka,Kvarner,1983.0,5.191,0.114
+Rijeka,Kvarner,1984.0,5.118,0.12
+Rijeka,Kvarner,1985.0,5.155,0.106
+Rijeka,Kvarner,1986.0,5.201,0.106
+Rijeka,Kvarner,1987.0,5.192,0.1
+Rijeka,Kvarner,1988.0,5.154,0.099
+Rijeka,Kvarner,1989.0,5.3,0.094
+Rijeka,Kvarner,1990.0,5.255,0.09
+Rijeka,Kvarner,1991.0,5.301,0.096
+Rijeka,Kvarner,1992.0,5.363,0.092
+Rijeka,Kvarner,1993.0,5.45,0.093
+Rijeka,Kvarner,1994.0,5.4,0.1
+Rijeka,Kvarner,1995.0,5.483,0.132
+Rijeka,Kvarner,1996.0,5.41,0.114
+Rijeka,Kvarner,1997.0,5.446,0.132
+Rijeka,Kvarner,1998.0,5.437,0.136
+Rijeka,Kvarner,1999.0,5.593,0.122
+Rijeka,Kvarner,2000.0,5.687,0.123
+Rijeka,Kvarner,2001.0,5.509,0.13
+Rijeka,Kvarner,2002.0,5.729,0.123
+Rijeka,Kvarner,2003.0,5.729,0.104
+Rijeka,Kvarner,2004.0,5.603,0.107
+Rijeka,Kvarner,2005.0,5.687,0.127
+Rijeka,Kvarner,2006.0,5.739,0.146
+Rijeka,Kvarner,2007.0,5.708,0.149
+Rijeka,Kvarner,2008.0,5.807,0.156
+Rijeka,Kvarner,2009.0,5.775,0.16
+Kraljevica,Kvarner,1976.0,4.638,0.102
+Kraljevica,Kvarner,1977.0,4.674,0.085
+Kraljevica,Kvarner,1978.0,4.706,0.079
+Kraljevica,Kvarner,1979.0,4.724,0.103
+Kraljevica,Kvarner,1980.0,4.562,0.087
+Kraljevica,Kvarner,1981.0,4.762,0.105
+Kraljevica,Kvarner,1982.0,4.974,0.09
+Kraljevica,Kvarner,1983.0,4.945,0.077
+Kraljevica,Kvarner,1984.0,4.908,0.082
+Kraljevica,Kvarner,1985.0,5.062,0.075
+Kraljevica,Kvarner,1986.0,5.077,0.089
+Kraljevica,Kvarner,1987.0,5.049,0.088
+Kraljevica,Kvarner,1988.0,5.203,0.069
+Kraljevica,Kvarner,1989.0,5.365,0.059
+Kraljevica,Kvarner,1990.0,5.31,0.065
+Kraljevica,Kvarner,1991.0,5.287,0.078
+Kraljevica,Kvarner,1992.0,5.314,0.06
+Kraljevica,Kvarner,1993.0,5.379,0.066
+Kraljevica,Kvarner,1994.0,5.342,0.075
+Kraljevica,Kvarner,1995.0,5.315,0.093
+Kraljevica,Kvarner,1996.0,5.344,0.086
+Kraljevica,Kvarner,1997.0,5.342,0.095
+Kraljevica,Kvarner,1998.0,5.25,0.103
+Kraljevica,Kvarner,1999.0,5.222,0.09
+Kraljevica,Kvarner,2000.0,5.193,0.094
+Kraljevica,Kvarner,2001.0,5.067,0.102
+Kraljevica,Kvarner,2002.0,5.209,0.095
+Kraljevica,Kvarner,2003.0,5.035,0.084
+Kraljevica,Kvarner,2004.0,4.948,0.087
+Kraljevica,Kvarner,2005.0,4.959,0.094
+Kraljevica,Kvarner,2006.0,4.922,0.107
+Kraljevica,Kvarner,2007.0,5.014,0.105
+Kraljevica,Kvarner,2008.0,5.014,0.123
+Kraljevica,Kvarner,2009.0,5.051,0.108
+Crikvenica,Kvarner,1976.0,3.752,0.115
+Crikvenica,Kvarner,1977.0,3.736,0.125
+Crikvenica,Kvarner,1978.0,3.856,0.093
+Crikvenica,Kvarner,1979.0,3.907,0.112
+Crikvenica,Kvarner,1980.0,3.759,0.102
+Crikvenica,Kvarner,1981.0,3.855,0.123
+Crikvenica,Kvarner,1982.0,3.891,0.117
+Crikvenica,Kvarner,1983.0,3.921,0.104
+Crikvenica,Kvarner,1984.0,3.965,0.102
+Crikvenica,Kvarner,1985.0,4.024,0.093
+Crikvenica,Kvarner,1986.0,4.003,0.088
+Crikvenica,Kvarner,1987.0,3.921,0.091
+Crikvenica,Kvarner,1988.0,3.973,0.081
+Crikvenica,Kvarner,1989.0,4.112,0.082
+Crikvenica,Kvarner,1990.0,4.172,0.083
+Crikvenica,Kvarner,1991.0,4.186,0.094
+Crikvenica,Kvarner,1992.0,4.157,0.09
+Crikvenica,Kvarner,1993.0,4.275,0.093
+Crikvenica,Kvarner,1994.0,4.348,0.108
+Crikvenica,Kvarner,1995.0,4.401,0.126
+Crikvenica,Kvarner,1996.0,4.566,0.112
+Crikvenica,Kvarner,1997.0,4.649,0.141
+Crikvenica,Kvarner,1998.0,4.641,0.152
+Crikvenica,Kvarner,1999.0,4.797,0.158
+Crikvenica,Kvarner,2000.0,4.796,0.167
+Crikvenica,Kvarner,2001.0,4.666,0.147
+Crikvenica,Kvarner,2002.0,4.826,0.124
+Crikvenica,Kvarner,2003.0,4.805,0.103
+Crikvenica,Kvarner,2004.0,4.785,0.12
+Crikvenica,Kvarner,2005.0,4.767,0.138
+Crikvenica,Kvarner,2006.0,4.776,0.145
+Crikvenica,Kvarner,2007.0,4.805,0.136
+Crikvenica,Kvarner,2008.0,4.832,0.148
+Crikvenica,Kvarner,2009.0,4.869,0.154
+Senj,Kvarner,1976.0,3.455,0.082
+Senj,Kvarner,1977.0,3.406,0.105
+Senj,Kvarner,1978.0,3.522,0.08
+Senj,Kvarner,1979.0,3.692,0.074
+Senj,Kvarner,1980.0,3.649,0.059
+Senj,Kvarner,1981.0,3.692,0.069
+Senj,Kvarner,1982.0,3.868,0.06
+Senj,Kvarner,1983.0,3.941,0.046
+Senj,Kvarner,1984.0,4.013,0.043
+Senj,Kvarner,1985.0,4.094,0.038
+Senj,Kvarner,1986.0,4.123,0.059
+Senj,Kvarner,1987.0,4.183,0.039
+Senj,Kvarner,1988.0,4.24,0.04
+Senj,Kvarner,1989.0,4.394,0.039
+Senj,Kvarner,1990.0,4.314,0.035
+Senj,Kvarner,1991.0,4.366,0.048
+Senj,Kvarner,1992.0,4.459,0.038
+Senj,Kvarner,1993.0,4.569,0.052
+Senj,Kvarner,1994.0,4.696,0.064
+Senj,Kvarner,1995.0,4.722,0.063
+Senj,Kvarner,1996.0,4.787,0.065
+Senj,Kvarner,1997.0,5.008,0.074
+Senj,Kvarner,1998.0,4.908,0.073
+Senj,Kvarner,1999.0,4.834,0.077
+Senj,Kvarner,2000.0,4.78,0.079
+Senj,Kvarner,2001.0,4.797,0.075
+Senj,Kvarner,2002.0,4.88,0.067
+Senj,Kvarner,2003.0,4.963,0.072
+Senj,Kvarner,2004.0,5.054,0.081
+Senj,Kvarner,2005.0,5.127,0.086
+Senj,Kvarner,2006.0,5.1,0.096
+Senj,Kvarner,2007.0,5.082,0.092
+Senj,Kvarner,2008.0,5.063,0.088
+Senj,Kvarner,2009.0,5.045,0.093
+Mali_Losinj,Kvarner,1976.0,3.779,0.057
+Mali_Losinj,Kvarner,1977.0,3.722,0.042
+Mali_Losinj,Kvarner,1978.0,3.802,0.044
+Mali_Losinj,Kvarner,1979.0,3.875,0.048
+Mali_Losinj,Kvarner,1980.0,3.802,0.052
+Mali_Losinj,Kvarner,1981.0,3.786,0.071
+Mali_Losinj,Kvarner,1982.0,4.058,0.046
+Mali_Losinj,Kvarner,1983.0,4.235,0.035
+Mali_Losinj,Kvarner,1984.0,4.285,0.039
+Mali_Losinj,Kvarner,1985.0,4.386,0.055
+Mali_Losinj,Kvarner,1986.0,4.379,0.052
+Mali_Losinj,Kvarner,1987.0,4.293,0.044
+Mali_Losinj,Kvarner,1988.0,4.138,0.075
+Mali_Losinj,Kvarner,1989.0,4.277,0.066
+Mali_Losinj,Kvarner,1990.0,4.379,0.06
+Mali_Losinj,Kvarner,1991.0,4.513,0.063
+Mali_Losinj,Kvarner,1992.0,4.313,0.067
+Mali_Losinj,Kvarner,1993.0,4.402,0.063
+Mali_Losinj,Kvarner,1994.0,4.493,0.075
+Mali_Losinj,Kvarner,1995.0,4.685,0.085
+Mali_Losinj,Kvarner,1996.0,4.916,0.085
+Mali_Losinj,Kvarner,1997.0,4.935,0.098
+Mali_Losinj,Kvarner,1998.0,5.027,0.119
+Mali_Losinj,Kvarner,1999.0,5.045,0.117
+Mali_Losinj,Kvarner,2000.0,5.035,0.12
+Mali_Losinj,Kvarner,2001.0,5.091,0.105
+Mali_Losinj,Kvarner,2002.0,5.036,0.093
+Mali_Losinj,Kvarner,2003.0,4.926,0.103
+Mali_Losinj,Kvarner,2004.0,4.897,0.092
+Mali_Losinj,Kvarner,2005.0,4.944,0.11
+Mali_Losinj,Kvarner,2006.0,5.109,0.123
+Mali_Losinj,Kvarner,2007.0,5.081,0.155
+Mali_Losinj,Kvarner,2008.0,5.163,0.138
+Mali_Losinj,Kvarner,2009.0,5.246,0.107
+Novalja,N Dalmatia,1976.0,4.586,0.122
+Novalja,N Dalmatia,1977.0,4.459,0.125
+Novalja,N Dalmatia,1978.0,4.586,0.116
+Novalja,N Dalmatia,1979.0,4.632,0.118
+Novalja,N Dalmatia,1980.0,4.593,0.115
+Novalja,N Dalmatia,1981.0,4.826,0.118
+Novalja,N Dalmatia,1982.0,4.955,0.101
+Novalja,N Dalmatia,1983.0,4.934,0.097
+Novalja,N Dalmatia,1984.0,4.934,0.098
+Novalja,N Dalmatia,1985.0,4.934,0.095
+Novalja,N Dalmatia,1986.0,5.103,0.086
+Novalja,N Dalmatia,1987.0,4.847,0.1
+Novalja,N Dalmatia,1988.0,4.728,0.104
+Novalja,N Dalmatia,1989.0,4.788,0.119
+Novalja,N Dalmatia,1990.0,4.875,0.106
+Novalja,N Dalmatia,1991.0,4.876,0.109
+Novalja,N Dalmatia,1992.0,4.719,0.115
+Novalja,N Dalmatia,1993.0,4.915,0.114
+Novalja,N Dalmatia,1994.0,4.906,0.127
+Novalja,N Dalmatia,1995.0,5.004,0.119
+Novalja,N Dalmatia,1996.0,5.24,0.124
+Novalja,N Dalmatia,1997.0,5.211,0.145
+Novalja,N Dalmatia,1998.0,5.152,0.16
+Novalja,N Dalmatia,1999.0,5.063,0.133
+Novalja,N Dalmatia,2000.0,4.935,0.136
+Novalja,N Dalmatia,2001.0,4.846,0.138
+Novalja,N Dalmatia,2002.0,4.789,0.119
+Novalja,N Dalmatia,2003.0,4.719,0.078
+Novalja,N Dalmatia,2004.0,4.558,0.105
+Novalja,N Dalmatia,2005.0,4.71,0.102
+Novalja,N Dalmatia,2006.0,4.837,0.099
+Novalja,N Dalmatia,2007.0,4.747,0.107
+Novalja,N Dalmatia,2008.0,4.906,0.117
+Novalja,N Dalmatia,2009.0,4.859,0.098
+Zadar,N Dalmatia,1976.0,3.505,0.093
+Zadar,N Dalmatia,1977.0,3.539,0.092
+Zadar,N Dalmatia,1978.0,3.426,0.093
+Zadar,N Dalmatia,1979.0,3.524,0.11
+Zadar,N Dalmatia,1980.0,3.605,0.106
+Zadar,N Dalmatia,1981.0,3.576,0.102
+Zadar,N Dalmatia,1982.0,3.676,0.099
+Zadar,N Dalmatia,1983.0,3.835,0.084
+Zadar,N Dalmatia,1984.0,3.984,0.082
+Zadar,N Dalmatia,1985.0,4.109,0.067
+Zadar,N Dalmatia,1986.0,4.094,0.064
+Zadar,N Dalmatia,1987.0,4.058,0.065
+Zadar,N Dalmatia,1988.0,4.006,0.069
+Zadar,N Dalmatia,1989.0,4.109,0.073
+Zadar,N Dalmatia,1990.0,4.184,0.064
+Zadar,N Dalmatia,1991.0,4.177,0.059
+Zadar,N Dalmatia,1992.0,4.342,0.058
+Zadar,N Dalmatia,1993.0,4.484,0.067
+Zadar,N Dalmatia,1994.0,4.468,0.075
+Zadar,N Dalmatia,1995.0,4.66,0.062
+Zadar,N Dalmatia,1996.0,4.805,0.086
+Zadar,N Dalmatia,1997.0,4.879,0.077
+Zadar,N Dalmatia,1998.0,4.89,0.075
+Zadar,N Dalmatia,1999.0,4.78,0.084
+Zadar,N Dalmatia,2000.0,4.648,0.092
+Zadar,N Dalmatia,2001.0,4.707,0.06
+Zadar,N Dalmatia,2002.0,4.806,0.061
+Zadar,N Dalmatia,2003.0,4.862,0.06
+Zadar,N Dalmatia,2004.0,4.898,0.079
+Zadar,N Dalmatia,2005.0,4.761,0.082
+Zadar,N Dalmatia,2006.0,4.862,0.088
+Zadar,N Dalmatia,2007.0,4.768,0.081
+Zadar,N Dalmatia,2008.0,4.98,0.091
+Zadar,N Dalmatia,2009.0,4.898,0.078
+Sibenik,N Dalmatia,1976.0,4.138,0.096
+Sibenik,N Dalmatia,1977.0,4.204,0.09
+Sibenik,N Dalmatia,1978.0,4.269,0.083
+Sibenik,N Dalmatia,1979.0,4.227,0.083
+Sibenik,N Dalmatia,1980.0,4.175,0.094
+Sibenik,N Dalmatia,1981.0,4.374,0.102
+Sibenik,N Dalmatia,1982.0,4.415,0.102
+Sibenik,N Dalmatia,1983.0,4.395,0.088
+Sibenik,N Dalmatia,1984.0,4.366,0.086
+Sibenik,N Dalmatia,1985.0,4.39,0.09
+Sibenik,N Dalmatia,1986.0,4.329,0.097
+Sibenik,N Dalmatia,1987.0,4.256,0.115
+Sibenik,N Dalmatia,1988.0,4.256,0.087
+Sibenik,N Dalmatia,1989.0,4.305,0.092
+Sibenik,N Dalmatia,1990.0,4.513,0.096
+Sibenik,N Dalmatia,1991.0,4.66,0.114
+Sibenik,N Dalmatia,1992.0,4.676,0.117
+Sibenik,N Dalmatia,1993.0,4.87,0.108
+Sibenik,N Dalmatia,1994.0,4.671,0.11
+Sibenik,N Dalmatia,1995.0,4.643,0.085
+Sibenik,N Dalmatia,1996.0,4.761,0.075
+Sibenik,N Dalmatia,1997.0,4.733,0.076
+Sibenik,N Dalmatia,1998.0,4.724,0.076
+Sibenik,N Dalmatia,1999.0,4.834,0.091
+Sibenik,N Dalmatia,2000.0,4.843,0.086
+Sibenik,N Dalmatia,2001.0,4.916,0.09
+Sibenik,N Dalmatia,2002.0,4.768,0.068
+Sibenik,N Dalmatia,2003.0,4.815,0.038
+Sibenik,N Dalmatia,2004.0,4.853,0.06
+Sibenik,N Dalmatia,2005.0,4.842,0.083
+Sibenik,N Dalmatia,2006.0,4.926,0.089
+Sibenik,N Dalmatia,2007.0,4.87,0.091
+Sibenik,N Dalmatia,2008.0,4.943,0.11
+Sibenik,N Dalmatia,2009.0,4.935,0.104
+Skradin,N Dalmatia,1976.0,3.864,0.127
+Skradin,N Dalmatia,1977.0,3.924,0.131
+Skradin,N Dalmatia,1978.0,3.962,0.129
+Skradin,N Dalmatia,1979.0,4.071,0.115
+Skradin,N Dalmatia,1980.0,4.057,0.13
+Skradin,N Dalmatia,1981.0,4.119,0.141
+Skradin,N Dalmatia,1982.0,4.382,0.147
+Skradin,N Dalmatia,1983.0,4.382,0.13
+Skradin,N Dalmatia,1984.0,4.499,0.121
+Skradin,N Dalmatia,1985.0,4.524,0.128
+Skradin,N Dalmatia,1986.0,4.466,0.113
+Skradin,N Dalmatia,1987.0,4.348,0.123
+Skradin,N Dalmatia,1988.0,4.285,0.121
+Skradin,N Dalmatia,1989.0,4.391,0.121
+Skradin,N Dalmatia,1990.0,4.571,0.105
+Skradin,N Dalmatia,1991.0,4.825,0.12
+Skradin,N Dalmatia,1992.0,4.909,0.102
+Skradin,N Dalmatia,1993.0,5.114,0.099
+Skradin,N Dalmatia,1994.0,5.004,0.096
+Skradin,N Dalmatia,1995.0,4.789,0.075
+Skradin,N Dalmatia,1996.0,4.73,0.086
+Skradin,N Dalmatia,1997.0,4.694,0.097
+Skradin,N Dalmatia,1998.0,4.622,0.108
+Skradin,N Dalmatia,1999.0,4.872,0.122
+Skradin,N Dalmatia,2000.0,4.834,0.118
+Skradin,N Dalmatia,2001.0,4.816,0.106
+Skradin,N Dalmatia,2002.0,4.695,0.094
+Skradin,N Dalmatia,2003.0,4.669,0.055
+Skradin,N Dalmatia,2004.0,4.655,0.086
+Skradin,N Dalmatia,2005.0,4.735,0.102
+Skradin,N Dalmatia,2006.0,4.859,0.115
+Skradin,N Dalmatia,2007.0,4.887,0.112
+Skradin,N Dalmatia,2008.0,4.881,0.121
+Skradin,N Dalmatia,2009.0,4.704,0.123
+Split,C Dalmatia,1976.0,3.875,0.131
+Split,C Dalmatia,1977.0,3.992,0.131
+Split,C Dalmatia,1978.0,3.992,0.152
+Split,C Dalmatia,1979.0,4.05,0.14
+Split,C Dalmatia,1980.0,3.999,0.153
+Split,C Dalmatia,1981.0,3.896,0.163
+Split,C Dalmatia,1982.0,4.167,0.174
+Split,C Dalmatia,1983.0,4.395,0.173
+Split,C Dalmatia,1984.0,4.439,0.183
+Split,C Dalmatia,1985.0,4.459,0.168
+Split,C Dalmatia,1986.0,4.403,0.179
+Split,C Dalmatia,1987.0,4.456,0.162
+Split,C Dalmatia,1988.0,4.427,0.145
+Split,C Dalmatia,1989.0,4.415,0.16
+Split,C Dalmatia,1990.0,4.44,0.16
+Split,C Dalmatia,1991.0,4.322,0.159
+Split,C Dalmatia,1992.0,4.378,0.154
+Split,C Dalmatia,1993.0,4.451,0.157
+Split,C Dalmatia,1994.0,4.496,0.149
+Split,C Dalmatia,1995.0,4.484,0.132
+Split,C Dalmatia,1996.0,4.696,0.113
+Split,C Dalmatia,1997.0,4.796,0.1
+Split,C Dalmatia,1998.0,4.744,0.106
+Split,C Dalmatia,1999.0,4.824,0.1
+Split,C Dalmatia,2000.0,4.628,0.111
+Split,C Dalmatia,2001.0,4.657,0.113
+Split,C Dalmatia,2002.0,4.546,0.096
+Split,C Dalmatia,2003.0,4.623,0.095
+Split,C Dalmatia,2004.0,4.651,0.089
+Split,C Dalmatia,2005.0,4.472,0.087
+Split,C Dalmatia,2006.0,4.615,0.092
+Split,C Dalmatia,2007.0,4.643,0.101
+Split,C Dalmatia,2008.0,4.707,0.098
+Split,C Dalmatia,2009.0,4.67,0.086
+Supetar,C Dalmatia,1976.0,5.082,0.151
+Supetar,C Dalmatia,1977.0,5.211,0.165
+Supetar,C Dalmatia,1978.0,5.236,0.174
+Supetar,C Dalmatia,1979.0,5.253,0.196
+Supetar,C Dalmatia,1980.0,5.256,0.202
+Supetar,C Dalmatia,1981.0,5.089,0.222
+Supetar,C Dalmatia,1982.0,5.35,0.231
+Supetar,C Dalmatia,1983.0,5.416,0.221
+Supetar,C Dalmatia,1984.0,5.51,0.218
+Supetar,C Dalmatia,1985.0,5.436,0.205
+Supetar,C Dalmatia,1986.0,5.343,0.199
+Supetar,C Dalmatia,1987.0,5.586,0.208
+Supetar,C Dalmatia,1988.0,5.559,0.203
+Supetar,C Dalmatia,1989.0,5.769,0.21
+Supetar,C Dalmatia,1990.0,5.883,0.211
+Supetar,C Dalmatia,1991.0,5.828,0.207
+Supetar,C Dalmatia,1992.0,5.789,0.213
+Supetar,C Dalmatia,1993.0,5.932,0.221
+Supetar,C Dalmatia,1994.0,5.817,0.201
+Supetar,C Dalmatia,1995.0,5.786,0.223
+Supetar,C Dalmatia,1996.0,5.838,0.196
+Supetar,C Dalmatia,1997.0,5.847,0.211
+Supetar,C Dalmatia,1998.0,5.805,0.213
+Supetar,C Dalmatia,1999.0,5.889,0.214
+Supetar,C Dalmatia,2000.0,5.7,0.221
+Supetar,C Dalmatia,2001.0,5.804,0.228
+Supetar,C Dalmatia,2002.0,5.659,0.226
+Supetar,C Dalmatia,2003.0,5.622,0.214
+Supetar,C Dalmatia,2004.0,5.506,0.227
+Supetar,C Dalmatia,2005.0,5.466,0.211
+Supetar,C Dalmatia,2006.0,5.531,0.233
+Supetar,C Dalmatia,2007.0,5.658,0.22
+Supetar,C Dalmatia,2008.0,5.548,0.229
+Supetar,C Dalmatia,2009.0,5.561,0.217
+Hvar,C Dalmatia,1976.0,3.992,0.12
+Hvar,C Dalmatia,1977.0,3.926,0.131
+Hvar,C Dalmatia,1978.0,3.926,0.119
+Hvar,C Dalmatia,1979.0,3.955,0.115
+Hvar,C Dalmatia,1980.0,4.05,0.12
+Hvar,C Dalmatia,1981.0,3.918,0.138
+Hvar,C Dalmatia,1982.0,4.175,0.134
+Hvar,C Dalmatia,1983.0,4.16,0.146
+Hvar,C Dalmatia,1984.0,4.021,0.137
+Hvar,C Dalmatia,1985.0,3.889,0.132
+Hvar,C Dalmatia,1986.0,3.868,0.136
+Hvar,C Dalmatia,1987.0,3.882,0.147
+Hvar,C Dalmatia,1988.0,3.868,0.145
+Hvar,C Dalmatia,1989.0,3.875,0.147
+Hvar,C Dalmatia,1990.0,3.963,0.156
+Hvar,C Dalmatia,1991.0,3.948,0.158
+Hvar,C Dalmatia,1992.0,4.028,0.143
+Hvar,C Dalmatia,1993.0,4.146,0.126
+Hvar,C Dalmatia,1994.0,4.117,0.122
+Hvar,C Dalmatia,1995.0,4.007,0.139
+Hvar,C Dalmatia,1996.0,4.159,0.134
+Hvar,C Dalmatia,1997.0,4.35,0.107
+Hvar,C Dalmatia,1998.0,4.314,0.12
+Hvar,C Dalmatia,1999.0,4.206,0.141
+Hvar,C Dalmatia,2000.0,4.146,0.145
+Hvar,C Dalmatia,2001.0,4.431,0.143
+Hvar,C Dalmatia,2002.0,4.322,0.121
+Hvar,C Dalmatia,2003.0,4.415,0.11
+Hvar,C Dalmatia,2004.0,4.501,0.131
+Hvar,C Dalmatia,2005.0,4.484,0.14
+Hvar,C Dalmatia,2006.0,4.541,0.138
+Hvar,C Dalmatia,2007.0,4.53,0.142
+Hvar,C Dalmatia,2008.0,4.743,0.169
+Hvar,C Dalmatia,2009.0,4.67,0.161
+Dubrovnik,S Dalmatia,1976.0,4.199,0.095
+Dubrovnik,S Dalmatia,1977.0,4.209,0.096
+Dubrovnik,S Dalmatia,1978.0,4.36,0.078
+Dubrovnik,S Dalmatia,1979.0,4.506,0.092
+Dubrovnik,S Dalmatia,1980.0,4.457,0.099
+Dubrovnik,S Dalmatia,1981.0,4.252,0.076
+Dubrovnik,S Dalmatia,1982.0,4.518,0.068
+Dubrovnik,S Dalmatia,1983.0,4.672,0.056
+Dubrovnik,S Dalmatia,1984.0,4.652,0.073
+Dubrovnik,S Dalmatia,1985.0,4.863,0.068
+Dubrovnik,S Dalmatia,1986.0,4.928,0.067
+Dubrovnik,S Dalmatia,1987.0,4.827,0.087
+Dubrovnik,S Dalmatia,1988.0,4.9,0.071
+Dubrovnik,S Dalmatia,1989.0,4.89,0.073
+Dubrovnik,S Dalmatia,1990.0,4.754,0.047
+Dubrovnik,S Dalmatia,1991.0,4.7,0.07
+Dubrovnik,S Dalmatia,1992.0,4.881,0.07
+Dubrovnik,S Dalmatia,1993.0,4.754,0.077
+Dubrovnik,S Dalmatia,1994.0,5.008,0.056
+Dubrovnik,S Dalmatia,1995.0,4.899,0.043
+Dubrovnik,S Dalmatia,1996.0,4.862,0.051
+Dubrovnik,S Dalmatia,1997.0,4.797,0.014
+Dubrovnik,S Dalmatia,1998.0,4.707,0.011
+Dubrovnik,S Dalmatia,1999.0,4.78,0.015
+Dubrovnik,S Dalmatia,2000.0,4.623,0.015
+Dubrovnik,S Dalmatia,2001.0,4.597,0.013
+Dubrovnik,S Dalmatia,2002.0,4.415,0.019
+Dubrovnik,S Dalmatia,2003.0,4.493,0.019
+Dubrovnik,S Dalmatia,2004.0,4.603,-0.001
+Dubrovnik,S Dalmatia,2005.0,4.431,0.007
+Dubrovnik,S Dalmatia,2006.0,4.39,0.037
+Dubrovnik,S Dalmatia,2007.0,4.379,0.053
+Dubrovnik,S Dalmatia,2008.0,4.513,0.061
+Dubrovnik,S Dalmatia,2009.0,4.256,0.078

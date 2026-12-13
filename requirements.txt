@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+matplotlib
+xarray
+netCDF4
+pyvinecopulib==1.0.1
+utide
+geopandas
+cmcrameri

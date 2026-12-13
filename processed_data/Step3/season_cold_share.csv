@@ -1,0 +1,27 @@
+location,region,n_joint,cold_share_joint,n_P_only,cold_share_P_only,n_S_only,cold_share_S_only
+Umag,Istria,12,1.0,96,0.333,44,0.886
+Porec,Istria,13,1.0,95,0.284,42,0.881
+Rovinj,Istria,16,1.0,83,0.253,46,0.913
+Pula,Istria,17,1.0,90,0.322,54,0.926
+Rijeka,Kvarner,12,1.0,75,0.573,42,0.905
+Kraljevica,Kvarner,11,0.909,85,0.529,46,0.891
+Crikvenica,Kvarner,9,0.889,89,0.404,45,0.933
+Senj,Kvarner,12,0.917,95,0.389,55,0.909
+Cres,Kvarner,16,0.938,79,0.418,49,0.878
+Mali_Losinj,Kvarner,12,0.917,93,0.538,56,0.875
+Rab,Kvarner,10,0.9,95,0.389,54,0.907
+Novalja,N Dalmatia,6,1.0,89,0.494,47,0.936
+Pag,N Dalmatia,5,1.0,92,0.446,57,0.912
+Zadar,N Dalmatia,8,1.0,98,0.429,51,0.922
+Biograd,N Dalmatia,6,1.0,93,0.527,54,0.889
+Sibenik,N Dalmatia,9,1.0,89,0.337,53,0.906
+Skradin,N Dalmatia,8,1.0,89,0.427,53,0.887
+Split,C Dalmatia,11,1.0,95,0.495,66,0.894
+Supetar,C Dalmatia,19,1.0,85,0.588,55,0.873
+Hvar,C Dalmatia,7,1.0,99,0.556,59,0.915
+Jelsa,C Dalmatia,9,1.0,89,0.618,57,0.912
+Komiza,C Dalmatia,6,1.0,98,0.571,64,0.875
+Makarska,C Dalmatia,16,0.875,82,0.585,51,0.941
+Korcula,S Dalmatia,7,0.857,97,0.567,54,0.907
+Ploce,S Dalmatia,11,0.909,82,0.549,55,0.909
+Dubrovnik,S Dalmatia,5,1.0,99,0.495,57,0.93

@@ -1,0 +1,21 @@
+variant,region,factor_q99,factor_q997,LMF95
+base,C Dalmatia,6.76,9.77,4.82
+base,Istria,8.74,11.23,4.82
+base,Kvarner,7.47,7.48,5.07
+base,N Dalmatia,5.6,7.16,4.71
+base,S Dalmatia,5.58,6.06,5.04
+qsel_093,C Dalmatia,7.3,11.2,4.82
+qsel_093,Istria,8.94,11.12,4.82
+qsel_093,Kvarner,7.31,6.8,5.07
+qsel_093,N Dalmatia,5.6,6.88,4.71
+qsel_093,S Dalmatia,6.73,7.89,5.04
+qsel_097,C Dalmatia,7.17,9.23,4.82
+qsel_097,Istria,9.32,14.44,4.82
+qsel_097,Kvarner,7.22,5.64,5.07
+qsel_097,N Dalmatia,5.59,7.69,4.71
+qsel_097,S Dalmatia,5.67,5.22,5.04
+win_pm1,C Dalmatia,4.79,5.81,3.91
+win_pm1,Istria,6.66,8.22,4.01
+win_pm1,Kvarner,4.24,3.61,3.99
+win_pm1,N Dalmatia,3.59,3.54,3.67
+win_pm1,S Dalmatia,3.96,2.86,4.12

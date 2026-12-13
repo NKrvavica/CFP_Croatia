@@ -1,0 +1,86 @@
+start,end,n_days,n_locations,n_regions,regions,footprint_km,locations,P_max_mm,S_max_m,month
+2020-12-07,2020-12-10,4,15,5,Istria;Kvarner;N Dalmatia;C Dalmatia;S Dalmatia,479.0,Umag;Porec;Rovinj;Pula;Cres;Mali_Losinj;Biograd;Sibenik;Skradin;Split;Supetar;Hvar;Makarska;Ploce;Dubrovnik,109.0,0.978,12
+1997-11-14,1997-11-14,1,10,3,N Dalmatia;C Dalmatia;S Dalmatia,215.0,Sibenik;Split;Supetar;Hvar;Jelsa;Komiza;Makarska;Korcula;Ploce;Dubrovnik,82.6,0.441,11
+2019-12-14,2019-12-14,1,9,4,Istria;Kvarner;N Dalmatia;C Dalmatia,366.0,Umag;Porec;Rovinj;Pula;Mali_Losinj;Zadar;Supetar;Jelsa;Makarska,77.8,0.801,12
+2019-11-13,2019-11-13,1,9,3,Istria;Kvarner;N Dalmatia,261.0,Umag;Porec;Rovinj;Pula;Mali_Losinj;Pag;Zadar;Biograd;Skradin,70.6,0.673,11
+1981-12-23,1981-12-25,3,8,4,Istria;N Dalmatia;C Dalmatia;S Dalmatia,390.0,Porec;Rovinj;Pula;Sibenik;Split;Supetar;Jelsa;Ploce,105.5,0.789,12
+1992-10-05,1992-10-05,1,7,3,Istria;Kvarner;C Dalmatia,324.0,Rovinj;Pula;Cres;Mali_Losinj;Supetar;Hvar;Jelsa,53.0,0.575,10
+2000-12-28,2000-12-28,1,6,2,Kvarner;S Dalmatia,337.0,Kraljevica;Crikvenica;Cres;Mali_Losinj;Rab;Ploce,61.0,0.668,12
+1992-03-27,1992-03-27,1,6,2,Kvarner;C Dalmatia,263.0,Kraljevica;Senj;Cres;Mali_Losinj;Rab;Supetar,92.2,0.644,3
+2013-01-21,2013-01-22,2,6,3,Kvarner;N Dalmatia;C Dalmatia,222.0,Senj;Rab;Novalja;Pag;Zadar;Supetar,90.4,0.565,1
+2020-10-04,2020-10-04,1,6,1,Kvarner,89.0,Rijeka;Crikvenica;Senj;Cres;Mali_Losinj;Rab,247.8,0.564,10
+1988-12-03,1988-12-03,1,6,4,Istria;Kvarner;N Dalmatia;C Dalmatia,308.0,Pula;Cres;Rab;Biograd;Supetar;Makarska,55.0,0.548,12
+1993-12-27,1993-12-27,1,6,3,Kvarner;C Dalmatia;S Dalmatia,296.0,Senj;Split;Supetar;Jelsa;Makarska;Ploce,94.7,0.534,12
+1983-03-26,1983-03-27,2,6,3,N Dalmatia;C Dalmatia;S Dalmatia,213.0,Zadar;Skradin;Hvar;Jelsa;Makarska;Ploce,66.1,0.505,3
+2013-02-12,2013-02-12,1,5,2,Istria;Kvarner,76.0,Porec;Rovinj;Pula;Rijeka;Kraljevica,86.8,0.698,2
+1981-10-27,1981-10-28,2,5,2,Istria;Kvarner,87.0,Umag;Porec;Rovinj;Pula;Cres,52.0,0.605,10
+1997-11-08,1997-11-08,1,5,2,Istria;Kvarner,76.0,Porec;Rovinj;Pula;Rijeka;Kraljevica,86.5,0.604,11
+1985-03-22,1985-03-23,2,5,2,Kvarner;N Dalmatia,148.0,Rijeka;Crikvenica;Novalja;Pag;Zadar,95.5,0.587,3
+2008-12-12,2008-12-12,1,5,2,Istria;Kvarner,73.0,Umag;Porec;Rovinj;Pula;Rijeka,79.0,0.587,12
+2007-02-13,2007-02-13,1,5,3,Istria;Kvarner;N Dalmatia,261.0,Umag;Porec;Rijeka;Kraljevica;Skradin,107.5,0.573,2
+1987-02-20,1987-02-21,2,5,2,N Dalmatia;C Dalmatia,96.0,Sibenik;Skradin;Split;Jelsa;Komiza,60.2,0.534,2
+2019-12-22,2019-12-23,2,4,2,Istria;N Dalmatia,267.0,Umag;Porec;Sibenik;Skradin,38.8,0.789,12
+2012-11-01,2012-11-01,1,4,2,Istria;Kvarner,96.0,Umag;Rovinj;Crikvenica;Cres,113.8,0.773,11
+2022-11-23,2022-11-23,1,4,3,Kvarner;N Dalmatia;C Dalmatia,279.0,Cres;Zadar;Supetar;Makarska,132.5,0.763,11
+2023-11-03,2023-11-05,3,4,3,Istria;Kvarner;N Dalmatia,179.0,Porec;Kraljevica;Cres;Zadar,81.6,0.705,11
+1992-12-06,1992-12-06,1,4,3,Istria;Kvarner;N Dalmatia,109.0,Pula;Rijeka;Cres;Pag,70.7,0.699,12
+1981-12-30,1981-12-30,1,4,2,Istria;Kvarner,84.0,Pula;Senj;Cres;Rab,77.5,0.64,12
+1983-02-07,1983-02-07,1,4,2,Kvarner;N Dalmatia,59.0,Cres;Mali_Losinj;Rab;Novalja,56.7,0.603,2
+2020-09-28,2020-09-28,1,4,1,Kvarner,61.0,Senj;Cres;Mali_Losinj;Rab,55.5,0.567,9
+2005-11-27,2005-11-27,1,4,1,Kvarner,52.0,Rijeka;Kraljevica;Crikvenica;Senj,86.4,0.543,11
+2001-11-14,2001-11-14,1,4,3,N Dalmatia;C Dalmatia;S Dalmatia,146.0,Sibenik;Split;Supetar;Ploce,59.6,0.44,11
+1990-12-14,1990-12-14,1,4,2,C Dalmatia;S Dalmatia,109.0,Hvar;Komiza;Korcula;Ploce,75.3,0.396,12
+2019-02-03,2019-02-03,1,3,2,Istria;Kvarner,70.0,Rovinj;Pula;Rijeka,99.8,0.669,2
+2008-03-24,2008-03-24,1,3,1,Kvarner,61.0,Senj;Cres;Mali_Losinj,58.0,0.658,3
+2004-12-27,2004-12-28,2,3,1,Kvarner,37.0,Kraljevica;Crikvenica;Cres,77.0,0.625,12
+1997-12-21,1997-12-21,1,3,2,N Dalmatia;C Dalmatia,221.0,Novalja;Supetar;Makarska,42.7,0.615,12
+2012-11-29,2012-11-29,1,3,2,Istria;Kvarner,119.0,Umag;Crikvenica;Senj,83.8,0.588,11
+1987-01-12,1987-01-12,1,3,1,C Dalmatia,52.0,Split;Supetar;Makarska,51.0,0.574,1
+1992-04-02,1992-04-02,1,3,2,C Dalmatia;S Dalmatia,43.0,Makarska;Korcula;Ploce,53.3,0.52,4
+1992-12-09,1992-12-10,2,3,1,C Dalmatia,80.0,Supetar;Komiza;Makarska,64.0,0.429,12
+2013-11-23,2013-11-23,1,3,1,N Dalmatia,43.0,Biograd;Sibenik;Skradin,55.4,0.422,11
+1996-01-01,1996-01-01,1,3,3,N Dalmatia;C Dalmatia;S Dalmatia,174.0,Biograd;Hvar;Korcula,63.2,0.421,1
+2003-11-02,2003-11-02,1,2,2,Istria;N Dalmatia,145.0,Umag;Novalja,47.2,0.724,11
+2000-11-07,2000-11-07,1,2,1,Istria,16.0,Porec;Rovinj,49.9,0.667,11
+1993-10-03,1993-10-03,1,2,2,Kvarner;N Dalmatia,150.0,Crikvenica;Biograd,49.5,0.646,10
+2009-02-03,2009-02-03,1,2,1,Istria,29.0,Rovinj;Pula,40.3,0.613,2
+2008-12-06,2008-12-06,1,2,1,Kvarner,28.0,Senj;Rab,52.0,0.584,12
+1989-03-02,1989-03-02,1,2,2,N Dalmatia;C Dalmatia,51.0,Sibenik;Split,35.9,0.583,3
+2021-12-09,2021-12-09,1,2,2,Kvarner;C Dalmatia,246.0,Mali_Losinj;Makarska,43.4,0.581,12
+1996-11-26,1996-11-26,1,2,1,Istria,29.0,Rovinj;Pula,42.2,0.559,11
+1996-11-19,1996-11-21,3,2,2,Kvarner;C Dalmatia,205.0,Senj;Split,65.4,0.546,11
+1982-12-19,1982-12-19,1,2,1,Kvarner,41.0,Kraljevica;Senj,78.4,0.537,12
+2009-02-08,2009-02-08,1,2,2,N Dalmatia;C Dalmatia,152.0,Pag;Split,65.0,0.44,2
+1987-11-25,1987-11-25,1,2,1,S Dalmatia,27.0,Korcula;Ploce,80.4,0.412,11
+1981-12-13,1981-12-13,1,2,1,N Dalmatia,9.0,Sibenik;Skradin,48.5,0.403,12
+2010-02-11,2010-02-11,1,2,1,C Dalmatia,31.0,Jelsa;Makarska,99.3,0.399,2
+2009-12-23,2009-12-23,1,1,1,Kvarner,0.0,Rijeka,110.0,0.723,12
+2022-12-16,2022-12-16,1,1,1,Kvarner,0.0,Rijeka,86.7,0.691,12
+1981-12-19,1981-12-19,1,1,1,N Dalmatia,0.0,Zadar,54.2,0.625,12
+1991-05-04,1991-05-04,1,1,1,Kvarner,0.0,Crikvenica,53.9,0.625,5
+2010-11-22,2010-11-22,1,1,1,Istria,0.0,Umag,47.0,0.597,11
+2009-01-27,2009-01-27,1,1,1,Istria,0.0,Pula,37.0,0.559,1
+1992-10-18,1992-10-18,1,1,1,Kvarner,0.0,Kraljevica,71.7,0.558,10
+2021-11-02,2021-11-02,1,1,1,Istria,0.0,Rovinj,39.9,0.558,11
+2018-03-16,2018-03-16,1,1,1,Kvarner,0.0,Rijeka,68.1,0.518,3
+1984-04-03,1984-04-03,1,1,1,Kvarner,0.0,Kraljevica,79.0,0.512,4
+2023-01-18,2023-01-18,1,1,1,Kvarner,0.0,Rab,46.9,0.503,1
+2021-02-11,2021-02-11,1,1,1,N Dalmatia,0.0,Novalja,43.5,0.499,2
+2000-04-05,2000-04-05,1,1,1,C Dalmatia,0.0,Makarska,49.8,0.476,4
+2023-01-21,2023-01-21,1,1,1,C Dalmatia,0.0,Komiza,49.2,0.461,1
+2003-02-05,2003-02-05,1,1,1,C Dalmatia,0.0,Supetar,41.5,0.45,2
+1989-02-26,1989-02-26,1,1,1,C Dalmatia,0.0,Makarska,56.8,0.449,2
+2013-03-15,2013-03-15,1,1,1,S Dalmatia,0.0,Dubrovnik,55.3,0.433,3
+2017-02-07,2017-02-07,1,1,1,C Dalmatia,0.0,Supetar,38.2,0.43,2
+1991-11-25,1991-11-25,1,1,1,C Dalmatia,0.0,Supetar,41.5,0.418,11
+1986-02-02,1986-02-02,1,1,1,C Dalmatia,0.0,Supetar,41.3,0.415,2
+1999-12-16,1999-12-16,1,1,1,C Dalmatia,0.0,Split,39.3,0.402,12
+2009-12-20,2009-12-20,1,1,1,S Dalmatia,0.0,Ploce,49.6,0.397,12
+2018-10-30,2018-10-30,1,1,1,C Dalmatia,0.0,Supetar,40.5,0.396,10
+1986-02-10,1986-02-10,1,1,1,C Dalmatia,0.0,Hvar,36.2,0.394,2
+1982-10-07,1982-10-07,1,1,1,C Dalmatia,0.0,Makarska,76.8,0.381,10
+1996-12-01,1996-12-01,1,1,1,C Dalmatia,0.0,Komiza,62.7,0.373,12
+2014-03-05,2014-03-05,1,1,1,S Dalmatia,0.0,Korcula,48.7,0.356,3
+2010-02-21,2010-02-21,1,1,1,S Dalmatia,0.0,Dubrovnik,44.2,0.351,2
+2013-01-25,2013-01-25,1,1,1,S Dalmatia,0.0,Korcula,68.5,0.351,1
+1981-01-16,1981-01-16,1,1,1,S Dalmatia,0.0,Dubrovnik,49.5,0.325,1

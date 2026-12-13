@@ -1,0 +1,10 @@
+# raw data (not redistributable, see README)
+data/rainfall/
+data/coexmed/
+data/tide_gauges/
+processed_data/Step1/paired_daily_P_S_*.csv
+processed_data/Validation/surge_obs_residual_*.csv
+# generated
+figures/
+__pycache__/
+*.pyc

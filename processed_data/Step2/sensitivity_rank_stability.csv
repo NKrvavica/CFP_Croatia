@@ -1,0 +1,15 @@
+variant,metric,spearman_with_base
+qsel_093,factor_q99,0.944
+qsel_093,factor_q997,0.912
+qsel_093,LMF95,1.0
+qsel_093,chi95,1.0
+qsel_097,factor_q99,0.925
+qsel_097,factor_q997,0.82
+qsel_097,LMF95,1.0
+qsel_097,chi95,1.0
+win_pm1,factor_q99,0.851
+win_pm1,factor_q997,0.874
+win_pm1,LMF95,0.792
+win_pm1,chi95,0.809
+AM (tau_condS),factor_q997,0.373
+AM (tau_condS),LMF95,0.321

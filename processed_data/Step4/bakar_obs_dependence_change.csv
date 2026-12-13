@@ -1,0 +1,10 @@
+rain_station,surge,n_days,dln_LMF,p_perm
+bakar_1951_2023,obs,22387,0.127,0.174
+bakar_1951_2023,mod_filtered,22387,0.192,0.042
+bakar_1951_2023,mod_raw,22387,0.17,0.094
+hreljin_1950_2023,obs,21969,0.144,0.136
+hreljin_1950_2023,mod_filtered,21969,0.135,0.194
+hreljin_1950_2023,mod_raw,21969,0.119,0.259
+rijeka_1950_2023,obs,22548,0.221,0.014
+rijeka_1950_2023,mod_filtered,22548,0.199,0.03
+rijeka_1950_2023,mod_raw,22548,0.185,0.064

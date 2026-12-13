@@ -1,0 +1,10 @@
+item,value,se,a,p_cond_below_50km,p_cond_above_200km
+e_folding_km_joint,115.0,10.0,0.45,0.37,0.08
+e_folding_km_rain,216.0,9.0,0.39,0.38,0.13
+e_folding_km_surge,721.0,9.0,1.0,0.95,0.67
+events_with_1_to_1_locations,30.0,,0.353,,
+events_with_2_to_3_locations,24.0,,0.282,,
+events_with_4_to_9_locations,29.0,,0.341,,
+events_with_10_to_99_locations,2.0,,0.024,,
+events_total,85.0,,,,
+events_multi_region,39.0,,0.459,,

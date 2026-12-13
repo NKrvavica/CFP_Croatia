@@ -1,0 +1,5 @@
+component,n_locations,n_local_sig,p_field_count,n_positive,mean_dln,p_field_mean
+rain,16,1,0.3985,8,0.001,0.994
+surge,16,0,1.0,0,-0.092,0.3515
+dependence,16,5,0.0225,16,0.189,0.003
+joint,16,2,0.166,13,0.098,0.396

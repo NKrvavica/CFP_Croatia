@@ -1,0 +1,65 @@
+location,region,variable,n_years,z,p,sen_slope_per_decade
+Umag,Istria,joint,61,-0.79,0.4318,0.0
+Umag,Istria,pe,61,-0.65,0.5126,-0.208
+Umag,Istria,se,61,-1.23,0.2197,-0.738
+Umag,Istria,S_annual_max,61,-0.69,0.4879,-0.0086
+Rovinj,Istria,joint,60,-0.86,0.3918,0.0
+Rovinj,Istria,pe,60,-0.77,0.4393,-0.252
+Rovinj,Istria,se,60,-0.88,0.3777,-0.514
+Rovinj,Istria,S_annual_max,60,-0.47,0.6415,-0.005
+Pula,Istria,joint,61,-0.51,0.6085,0.0
+Pula,Istria,pe,61,-1.96,0.0506,-0.504
+Pula,Istria,se,61,-1.21,0.2269,-0.715
+Pula,Istria,S_annual_max,61,-0.94,0.3474,-0.0079
+Rijeka,Kvarner,joint,63,1.5,0.1329,0.202
+Rijeka,Kvarner,pe,63,3.75,0.0002,0.5
+Rijeka,Kvarner,se,63,-0.67,0.506,-0.29
+Rijeka,Kvarner,S_annual_max,63,-0.31,0.7573,-0.003
+Kraljevica,Kvarner,joint,60,1.22,0.2239,0.23
+Kraljevica,Kvarner,pe,60,-0.36,0.7202,-0.097
+Kraljevica,Kvarner,se,60,-0.34,0.7303,-0.115
+Kraljevica,Kvarner,S_annual_max,60,0.01,0.9949,0.0004
+Crikvenica,Kvarner,joint,61,3.3,0.001,0.263
+Crikvenica,Kvarner,pe,61,1.56,0.119,0.455
+Crikvenica,Kvarner,se,61,-1.03,0.301,-0.589
+Crikvenica,Kvarner,S_annual_max,61,-0.43,0.6678,-0.0054
+Senj,Kvarner,joint,63,2.49,0.0129,0.257
+Senj,Kvarner,pe,63,1.9,0.058,0.629
+Senj,Kvarner,se,63,-0.9,0.37,-0.477
+Senj,Kvarner,S_annual_max,63,-0.47,0.6352,-0.0046
+Mali_Losinj,Kvarner,joint,63,2.03,0.0425,0.197
+Mali_Losinj,Kvarner,pe,63,0.33,0.741,0.0
+Mali_Losinj,Kvarner,se,63,-1.03,0.3033,-0.567
+Mali_Losinj,Kvarner,S_annual_max,63,-0.06,0.9527,-0.0006
+Novalja,N Dalmatia,joint,60,-0.71,0.4762,0.0
+Novalja,N Dalmatia,pe,60,-0.88,0.3796,-0.038
+Novalja,N Dalmatia,se,60,-0.57,0.5699,-0.278
+Novalja,N Dalmatia,S_annual_max,60,-0.12,0.9035,-0.0018
+Zadar,N Dalmatia,joint,63,1.28,0.2015,0.012
+Zadar,N Dalmatia,pe,63,-0.59,0.5565,-0.176
+Zadar,N Dalmatia,se,63,-0.84,0.4027,-0.455
+Zadar,N Dalmatia,S_annual_max,63,-0.51,0.61,-0.0043
+Sibenik,N Dalmatia,joint,63,0.7,0.4859,0.0
+Sibenik,N Dalmatia,pe,63,-0.43,0.6708,0.0
+Sibenik,N Dalmatia,se,63,-0.6,0.5488,-0.249
+Sibenik,N Dalmatia,S_annual_max,63,-0.38,0.7042,-0.0024
+Skradin,N Dalmatia,joint,62,0.42,0.6712,0.001
+Skradin,N Dalmatia,pe,62,-0.12,0.9033,-0.025
+Skradin,N Dalmatia,se,62,-0.53,0.599,-0.22
+Skradin,N Dalmatia,S_annual_max,62,-0.5,0.6184,-0.0031
+Split,C Dalmatia,joint,63,0.86,0.3891,0.0
+Split,C Dalmatia,pe,63,-0.49,0.6265,-0.011
+Split,C Dalmatia,se,63,-0.62,0.5369,-0.257
+Split,C Dalmatia,S_annual_max,63,-0.58,0.5611,-0.0041
+Supetar,C Dalmatia,joint,63,-0.65,0.5145,0.0
+Supetar,C Dalmatia,pe,63,-1.99,0.0462,-0.87
+Supetar,C Dalmatia,se,63,-0.91,0.3636,-0.5
+Supetar,C Dalmatia,S_annual_max,63,-0.71,0.4766,-0.005
+Hvar,C Dalmatia,joint,63,0.39,0.6973,0.0
+Hvar,C Dalmatia,pe,63,-0.2,0.8408,0.0
+Hvar,C Dalmatia,se,63,-1.19,0.2349,-0.556
+Hvar,C Dalmatia,S_annual_max,63,-0.81,0.4199,-0.0047
+Dubrovnik,S Dalmatia,joint,63,-1.8,0.0723,-0.082
+Dubrovnik,S Dalmatia,pe,63,-1.51,0.1314,-0.613
+Dubrovnik,S Dalmatia,se,63,-0.91,0.3605,-0.499
+Dubrovnik,S Dalmatia,S_annual_max,63,-0.44,0.6589,-0.0014

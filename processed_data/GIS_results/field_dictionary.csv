@@ -1,0 +1,85 @@
+﻿field,description,unit,source
+name,location identifier used in the scripts,,Step1
+name_hr,location name with Croatian characters,,
+region,region,,
+lon,longitude,deg E,Step1
+lat,latitude,deg N,Step1
+tau_S,"Kendall tau, rainfall on surge peaks (same day)",,Step1
+tauS_q,BH adjusted p value of tau_S,,Step1
+tauS_sig,tau_S significant (1) at q < 0.05,,Step1
+tau_P,"Kendall tau, surge on rainfall peaks (same day)",,Step1
+tauP_sig,tau_P significant (1) at q < 0.05,,Step1
+LMF95,"likelihood multiplication factor, q = 0.95",,Step1
+LMF95_adj,"LMF, q = 0.95, season adjusted",,Step1
+LMF99,"likelihood multiplication factor, q = 0.99",,Step1
+chi95,"empirical chi, q = 0.95",,Step1
+jnt95_dec,joint days above q = 0.95 per decade,days per decade,Step1
+P1yr_mm,"daily rainfall level, q = 0.997 (about 1 year)",mm,Step2
+S1yr_m,"daily maximum surge level, q = 0.997 (about 1 year)",m,Step2
+JRP_yr,"joint return period at q = 0.997, model average",years,Step2
+JRP_lo,"JRP, 5 % bootstrap quantile",years,Step2
+JRP_hi,"JRP, 95 % bootstrap quantile",years,Step2
+CEP_pct,compound event potential: annual probability of joint exceedance of the 1 year levels,% per year,Step2
+CEP_lo,"CEP, lower limit of 90 % interval",% per year,Step2
+CEP_hi,"CEP, upper limit of 90 % interval",% per year,Step2
+factor,"JRP under independence / JRP, q = 0.997",,Step2
+factor_lo,"factor, lower limit of 90 % interval",,Step2
+factor_hi,"factor, upper limit of 90 % interval",,Step2
+factor99,"JRP under independence / JRP, q = 0.99",,Step2
+copula,"best copula family (AIC), q = 0.997",,Step2
+n_emp,"observed joint events above the 1 year levels, 1981-2023",count,Step2
+consist,model consistent with observed frequency (1),,Step2
+CEP_full,CEP with the full set of ten copula families (upper bound),% per year,Step2/copula_FULL_sensitivity
+eta,"coefficient of tail dependence, all days",,Step2 tail
+eta_lo,"eta, 5 % bootstrap quantile, all days",,Step2 tail
+eta_hi,"eta, 95 % bootstrap quantile, all days",,Step2 tail
+eta_c,"coefficient of tail dependence, cold days",,Step2 tail
+eta_c_lo,"eta, 5 % bootstrap quantile, cold days",,Step2 tail
+eta_c_hi,"eta, 95 % bootstrap quantile, cold days",,Step2 tail
+tauAM_S,"Kendall tau, annual maxima of surge",,Step2 sensitivity
+n_joint99,"joint events above q = 0.99, 1981-2023",count,Step3
+cold_jnt,share of joint events in October-March,,Step3
+cold_Ponly,share of rainfall only events in October-March,,Step3
+LMF_cold,LMF q = 0.95 within the cold season,,Step3
+LMF_warm,LMF q = 0.95 within the warm season,,Step3
+LMF_ratio,cold to warm season LMF ratio,,Step3
+trend_set,location in the trend subset 1961-2023 (1),,Step4
+dlnLMF,"change in LMF, log ratio 1992-2023 vs 1961-1991",,Step4
+dlnLMF_lo,"dlnLMF, 5 % bootstrap quantile",,Step4
+dlnLMF_hi,"dlnLMF, 95 % bootstrap quantile",,Step4
+dlnLMF_p,"dlnLMF, permutation p value",,Step4
+dLMF_sig,dlnLMF significant (1) at p < 0.05,,Step4
+dlnPrain,"change in rainfall exceedance frequency, log ratio",,Step4
+dlnPsurge,"change in surge exceedance frequency, log ratio (model, not confirmed by gauges)",,Step4
+dlnJoint,"change in joint exceedance frequency, log ratio",,Step4
+mk_joint_z,"modified Mann Kendall z, annual joint days",,Step4
+mk_joint_p,"modified Mann Kendall p, annual joint days",,Step4
+sen_joint,Sen slope of annual joint days,days per decade,Step4
+P1yr_mm,daily rainfall exceeded about once per year (daily quantile 0.997),mm,Step6
+S1yr_m,daily maximum surge exceeded about once per year (daily quantile 0.997),m,Step6
+P10_mm,"10 year daily rainfall (GPD), sensitivity only",mm,Step6
+S10_m,"10 year daily maximum surge (GPD), sensitivity only",m,Step6
+nCEP,CEP / 95th percentile over the locations,,Step6
+nP1,P1yr / 95th percentile over the locations,,Step6
+nS1,S1yr / 95th percentile over the locations,,Step6
+H_idx,"compound hazard index H, geometric mean of nCEP, nP1, nS1",1 = 95th percentile level,Step6
+H_rank,rank of H (1 = highest),,Step6
+H_rk_lo,"rank of H, 5 % quantile over weights and normalisation",,Step6
+H_rk_hi,"rank of H, 95 % quantile over weights and normalisation",,Step6
+H_rkb_lo,"rank of H, 5 % bootstrap quantile (sampling)",,Step6
+H_rkb_hi,"rank of H, 95 % bootstrap quantile (sampling)",,Step6
+E_idx,"exposure index (authors, low lying built environment)",,Exposure
+nE,"percentile rank of E over the locations (rank / N), as used in CFP",0-1,Step6
+CFP_idx,"compound flood potential CFP, geometric mean of the percentile ranks of H and E",0-1,Step6
+CFP_rank,rank of CFP (1 = highest),,Step6
+CFP_rkb_lo,"rank of CFP, 5 % bootstrap quantile (sampling of H)",,Step6
+CFP_rkb_hi,"rank of CFP, 95 % bootstrap quantile (sampling of H)",,Step6
+CFP_rk_lo,"rank of CFP, 5 % quantile over weights and normalisation",,Step6
+CFP_rk_hi,"rank of CFP, 95 % quantile over weights and normalisation",,Step6
+CFP_A,"CFP sensitivity: H and E/P95(E), equal-influence weight of E",0-1,Step6
+CFP_A_rank,rank of CFP_A (1 = highest),,Step6
+I_paprot,"reference: original Paprotny form (arithmetic, copula on all days)",0-1,Step6
+n_coastev,number of coastal joint events (q = 0.99) the location took part in,count,Step5
+in_2020dec,part of the 7-10 December 2020 event (1),,Step5
+x_3765,"easting, HTRS96/TM",m,
+y_3765,"northing, HTRS96/TM",m,

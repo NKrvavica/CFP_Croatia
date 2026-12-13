@@ -1,0 +1,33 @@
+location,region,surge,dln_LMF_fixed,dln_LMF_half_specific
+Umag,Istria,raw,0.166,0.098
+Umag,Istria,filtered,0.152,0.147
+Rovinj,Istria,raw,0.149,0.079
+Rovinj,Istria,filtered,0.142,0.133
+Pula,Istria,raw,0.264,0.197
+Pula,Istria,filtered,0.203,0.197
+Rijeka,Kvarner,raw,0.194,0.143
+Rijeka,Kvarner,filtered,0.175,0.169
+Kraljevica,Kvarner,raw,0.11,0.089
+Kraljevica,Kvarner,filtered,0.128,0.089
+Crikvenica,Kvarner,raw,0.293,0.258
+Crikvenica,Kvarner,filtered,0.298,0.241
+Senj,Kvarner,raw,0.375,0.349
+Senj,Kvarner,filtered,0.364,0.359
+Mali_Losinj,Kvarner,raw,0.318,0.328
+Mali_Losinj,Kvarner,filtered,0.342,0.296
+Novalja,N Dalmatia,raw,0.112,0.076
+Novalja,N Dalmatia,filtered,0.041,0.038
+Zadar,N Dalmatia,raw,0.333,0.342
+Zadar,N Dalmatia,filtered,0.29,0.311
+Sibenik,N Dalmatia,raw,0.118,0.076
+Sibenik,N Dalmatia,filtered,0.156,0.15
+Skradin,N Dalmatia,raw,0.13,0.077
+Skradin,N Dalmatia,filtered,0.181,0.183
+Split,C Dalmatia,raw,0.168,0.187
+Split,C Dalmatia,filtered,0.186,0.16
+Supetar,C Dalmatia,raw,0.157,0.093
+Supetar,C Dalmatia,filtered,0.176,0.089
+Hvar,C Dalmatia,raw,0.083,0.114
+Hvar,C Dalmatia,filtered,0.145,0.134
+Dubrovnik,S Dalmatia,raw,0.051,0.065
+Dubrovnik,S Dalmatia,filtered,0.031,0.025

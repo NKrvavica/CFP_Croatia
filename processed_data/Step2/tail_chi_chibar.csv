@@ -1,0 +1,729 @@
+location,region,season,measure,q,value,q05,q95
+Umag,Istria,all,chi,0.9,0.353,0.3385,0.3728
+Umag,Istria,all,chibar,0.9,0.3771,0.3607,0.4002
+Umag,Istria,all,chi,0.925,0.2973,0.2749,0.3164
+Umag,Istria,all,chibar,0.925,0.3625,0.3349,0.3848
+Umag,Istria,all,chi,0.95,0.2264,0.2,0.2507
+Umag,Istria,all,chibar,0.95,0.3377,0.3014,0.369
+Umag,Istria,all,chi,0.97,0.1637,0.1285,0.2031
+Umag,Istria,all,chibar,0.97,0.3194,0.2621,0.3749
+Umag,Istria,all,chi,0.98,0.1296,0.098,0.1602
+Umag,Istria,all,chibar,0.98,0.3141,0.2552,0.3625
+Umag,Istria,all,chi,0.99,0.0733,0.0411,0.1259
+Umag,Istria,all,chibar,0.99,0.2767,0.1813,0.3796
+Umag,Istria,all,chi,0.995,0.0267,0.0,0.08
+Umag,Istria,all,chibar,0.995,0.1882,0.1039,0.3583
+Umag,Istria,cold,chi,0.9,0.3976,0.3722,0.4228
+Umag,Istria,cold,chibar,0.9,0.429,0.3997,0.4565
+Umag,Istria,cold,chi,0.925,0.3145,0.2889,0.3444
+Umag,Istria,cold,chibar,0.925,0.3829,0.352,0.4172
+Umag,Istria,cold,chi,0.95,0.2691,0.2251,0.3
+Umag,Istria,cold,chibar,0.95,0.3903,0.3356,0.4271
+Umag,Istria,cold,chi,0.97,0.2267,0.1749,0.2812
+Umag,Istria,cold,chibar,0.97,0.4062,0.336,0.4688
+Umag,Istria,cold,chi,0.98,0.2053,0.1558,0.247
+Umag,Istria,cold,chibar,0.98,0.4239,0.3561,0.4728
+Umag,Istria,cold,chi,0.99,0.08,0.039,0.1429
+Umag,Istria,cold,chibar,0.99,0.2924,0.1726,0.4054
+Umag,Istria,cold,chi,0.995,0.0811,0.0,0.1622
+Umag,Istria,cold,chibar,0.995,0.3585,0.1892,0.4904
+Porec,Istria,all,chi,0.9,0.3485,0.3299,0.3651
+Porec,Istria,all,chibar,0.9,0.3723,0.3492,0.3911
+Porec,Istria,all,chi,0.925,0.2934,0.2748,0.3125
+Porec,Istria,all,chibar,0.925,0.3573,0.3348,0.3798
+Porec,Istria,all,chi,0.95,0.2289,0.2056,0.2592
+Porec,Istria,all,chibar,0.95,0.3406,0.3088,0.3786
+Porec,Istria,all,chi,0.97,0.1758,0.1419,0.2107
+Porec,Istria,all,chibar,0.97,0.3367,0.2844,0.3852
+Porec,Istria,all,chi,0.98,0.1397,0.0986,0.1795
+Porec,Istria,all,chibar,0.98,0.33,0.2563,0.3901
+Porec,Istria,all,chi,0.99,0.0839,0.0382,0.1226
+Porec,Istria,all,chibar,0.99,0.3013,0.1704,0.3743
+Porec,Istria,all,chi,0.995,0.0641,0.013,0.1267
+Porec,Istria,all,chibar,0.995,0.3175,0.1802,0.4392
+Porec,Istria,cold,chi,0.9,0.3921,0.3706,0.4208
+Porec,Istria,cold,chibar,0.9,0.4213,0.3974,0.4538
+Porec,Istria,cold,chi,0.925,0.3413,0.3151,0.3641
+Porec,Istria,cold,chibar,0.925,0.4133,0.3838,0.439
+Porec,Istria,cold,chi,0.95,0.2596,0.2276,0.2982
+Porec,Istria,cold,chibar,0.95,0.3797,0.339,0.4243
+Porec,Istria,cold,chi,0.97,0.235,0.1845,0.279
+Porec,Istria,cold,chibar,0.97,0.4156,0.3501,0.4665
+Porec,Istria,cold,chi,0.98,0.1923,0.1346,0.2517
+Porec,Istria,cold,chibar,0.98,0.4071,0.3228,0.4789
+Porec,Istria,cold,chi,0.99,0.1026,0.0513,0.1688
+Porec,Istria,cold,chibar,0.99,0.3383,0.2163,0.4442
+Porec,Istria,cold,chi,0.995,0.1026,0.0256,0.1842
+Porec,Istria,cold,chibar,0.995,0.3988,0.1885,0.5178
+Rovinj,Istria,all,chi,0.9,0.3578,0.3389,0.3727
+Rovinj,Istria,all,chibar,0.9,0.3822,0.3607,0.4004
+Rovinj,Istria,all,chi,0.925,0.3017,0.2846,0.3232
+Rovinj,Istria,all,chibar,0.925,0.3668,0.3465,0.393
+Rovinj,Istria,all,chi,0.95,0.2483,0.2223,0.2674
+Rovinj,Istria,all,chibar,0.95,0.3649,0.3319,0.3891
+Rovinj,Istria,all,chi,0.97,0.185,0.1547,0.2169
+Rovinj,Istria,all,chibar,0.97,0.35,0.3056,0.3929
+Rovinj,Istria,all,chi,0.98,0.1623,0.125,0.198
+Rovinj,Istria,all,chibar,0.98,0.3653,0.3056,0.4142
+Rovinj,Istria,all,chi,0.99,0.1067,0.0656,0.1544
+Rovinj,Istria,all,chibar,0.99,0.3466,0.2574,0.4235
+Rovinj,Istria,all,chi,0.995,0.0667,0.0267,0.1317
+Rovinj,Istria,all,chibar,0.995,0.3241,0.1882,0.4478
+Rovinj,Istria,cold,chi,0.9,0.3949,0.3707,0.4227
+Rovinj,Istria,cold,chibar,0.9,0.425,0.3981,0.4554
+Rovinj,Istria,cold,chi,0.925,0.3422,0.3104,0.3693
+Rovinj,Istria,cold,chibar,0.925,0.4143,0.378,0.4451
+Rovinj,Istria,cold,chi,0.95,0.2647,0.2406,0.3089
+Rovinj,Istria,cold,chibar,0.95,0.3852,0.3559,0.4367
+Rovinj,Istria,cold,chi,0.97,0.2207,0.1886,0.2689
+Rovinj,Istria,cold,chibar,0.97,0.3989,0.3555,0.4555
+Rovinj,Istria,cold,chi,0.98,0.2119,0.1523,0.2618
+Rovinj,Istria,cold,chibar,0.98,0.4309,0.3507,0.4899
+Rovinj,Istria,cold,chi,0.99,0.1351,0.0556,0.2001
+Rovinj,Istria,cold,chibar,0.99,0.395,0.2313,0.4829
+Rovinj,Istria,cold,chi,0.995,0.1351,0.0263,0.1892
+Rovinj,Istria,cold,chibar,0.995,0.4524,0.2013,0.5233
+Pula,Istria,all,chi,0.9,0.375,0.3564,0.394
+Pula,Istria,all,chibar,0.9,0.4027,0.3817,0.424
+Pula,Istria,all,chi,0.925,0.3141,0.2921,0.3359
+Pula,Istria,all,chibar,0.925,0.3811,0.3559,0.4076
+Pula,Istria,all,chi,0.95,0.2596,0.234,0.2777
+Pula,Istria,all,chibar,0.95,0.3789,0.3467,0.4016
+Pula,Istria,all,chi,0.97,0.1812,0.1542,0.2013
+Pula,Istria,all,chibar,0.97,0.3448,0.3045,0.3729
+Pula,Istria,all,chi,0.98,0.1484,0.1146,0.1806
+Pula,Istria,all,chibar,0.98,0.3452,0.2869,0.3913
+Pula,Istria,all,chi,0.99,0.1097,0.0769,0.1538
+Pula,Istria,all,chibar,0.99,0.3521,0.2844,0.4221
+Pula,Istria,all,chi,0.995,0.0641,0.0132,0.141
+Pula,Istria,all,chibar,0.995,0.3171,0.1823,0.4605
+Pula,Istria,cold,chi,0.9,0.4036,0.3797,0.4315
+Pula,Istria,cold,chibar,0.9,0.4339,0.4074,0.465
+Pula,Istria,cold,chi,0.925,0.3523,0.3247,0.3817
+Pula,Istria,cold,chibar,0.925,0.4263,0.3943,0.4579
+Pula,Istria,cold,chi,0.95,0.2591,0.2234,0.2831
+Pula,Istria,cold,chibar,0.95,0.3789,0.3333,0.4066
+Pula,Istria,cold,chi,0.97,0.2078,0.1581,0.2479
+Pula,Istria,cold,chibar,0.97,0.3818,0.3102,0.4323
+Pula,Istria,cold,chi,0.98,0.1948,0.1484,0.2353
+Pula,Istria,cold,chibar,0.98,0.4109,0.3447,0.4603
+Pula,Istria,cold,chi,0.99,0.1299,0.0649,0.1949
+Pula,Istria,cold,chibar,0.99,0.3863,0.2555,0.4769
+Pula,Istria,cold,chi,0.995,0.0789,0.0,0.1842
+Pula,Istria,cold,chibar,0.995,0.3536,0.1844,0.5175
+Rijeka,Kvarner,all,chi,0.9,0.3934,0.3737,0.4079
+Rijeka,Kvarner,all,chibar,0.9,0.4238,0.4014,0.4396
+Rijeka,Kvarner,all,chi,0.925,0.3475,0.3277,0.3704
+Rijeka,Kvarner,all,chibar,0.925,0.4205,0.3978,0.4458
+Rijeka,Kvarner,all,chi,0.95,0.2704,0.2519,0.2977
+Rijeka,Kvarner,all,chibar,0.95,0.3924,0.3699,0.4239
+Rijeka,Kvarner,all,chi,0.97,0.1936,0.1677,0.2239
+Rijeka,Kvarner,all,chibar,0.97,0.3625,0.3253,0.4023
+Rijeka,Kvarner,all,chi,0.98,0.1587,0.1178,0.1847
+Rijeka,Kvarner,all,chibar,0.98,0.3598,0.2931,0.397
+Rijeka,Kvarner,all,chi,0.99,0.0769,0.0513,0.1211
+Rijeka,Kvarner,all,chibar,0.99,0.2852,0.2165,0.3714
+Rijeka,Kvarner,all,chi,0.995,0.0385,0.0127,0.0886
+Rijeka,Kvarner,all,chibar,0.995,0.239,0.0981,0.3718
+Rijeka,Kvarner,cold,chi,0.9,0.4023,0.3872,0.4322
+Rijeka,Kvarner,cold,chibar,0.9,0.4334,0.4162,0.4663
+Rijeka,Kvarner,cold,chi,0.925,0.3282,0.3083,0.3595
+Rijeka,Kvarner,cold,chibar,0.925,0.3984,0.3749,0.4338
+Rijeka,Kvarner,cold,chi,0.95,0.2755,0.2404,0.3062
+Rijeka,Kvarner,cold,chibar,0.95,0.3982,0.3554,0.4335
+Rijeka,Kvarner,cold,chi,0.97,0.1745,0.1404,0.2213
+Rijeka,Kvarner,cold,chibar,0.97,0.3352,0.2822,0.3985
+Rijeka,Kvarner,cold,chi,0.98,0.121,0.0897,0.1795
+Rijeka,Kvarner,cold,chibar,0.98,0.2986,0.238,0.3902
+Rijeka,Kvarner,cold,chi,0.99,0.0769,0.026,0.1282
+Rijeka,Kvarner,cold,chibar,0.99,0.285,0.1175,0.3835
+Rijeka,Kvarner,cold,chi,0.995,0.0513,0.0,0.1053
+Rijeka,Kvarner,cold,chibar,0.995,0.2819,0.1828,0.4132
+Kraljevica,Kvarner,all,chi,0.9,0.3895,0.3733,0.405
+Kraljevica,Kvarner,all,chibar,0.9,0.4189,0.4006,0.4366
+Kraljevica,Kvarner,all,chi,0.925,0.3423,0.3235,0.3604
+Kraljevica,Kvarner,all,chibar,0.925,0.4154,0.3928,0.4349
+Kraljevica,Kvarner,all,chi,0.95,0.263,0.2355,0.2803
+Kraljevica,Kvarner,all,chibar,0.95,0.3831,0.3487,0.4036
+Kraljevica,Kvarner,all,chi,0.97,0.1836,0.1587,0.2039
+Kraljevica,Kvarner,all,chibar,0.97,0.3482,0.3114,0.3763
+Kraljevica,Kvarner,all,chi,0.98,0.1331,0.1023,0.1651
+Kraljevica,Kvarner,all,chibar,0.98,0.3199,0.2636,0.3702
+Kraljevica,Kvarner,all,chi,0.99,0.0714,0.0325,0.0903
+Kraljevica,Kvarner,all,chibar,0.99,0.2716,0.1466,0.314
+Kraljevica,Kvarner,all,chi,0.995,0.039,0.0127,0.0769
+Kraljevica,Kvarner,all,chibar,0.995,0.2405,0.0989,0.347
+Kraljevica,Kvarner,cold,chi,0.9,0.3963,0.3706,0.4211
+Kraljevica,Kvarner,cold,chibar,0.9,0.4271,0.3973,0.454
+Kraljevica,Kvarner,cold,chi,0.925,0.3151,0.2965,0.3444
+Kraljevica,Kvarner,cold,chibar,0.925,0.3837,0.3613,0.4174
+Kraljevica,Kvarner,cold,chi,0.95,0.25,0.2222,0.2795
+Kraljevica,Kvarner,cold,chibar,0.95,0.3686,0.332,0.4034
+Kraljevica,Kvarner,cold,chi,0.97,0.1454,0.1106,0.193
+Kraljevica,Kvarner,cold,chibar,0.97,0.2908,0.2287,0.3625
+Kraljevica,Kvarner,cold,chi,0.98,0.1053,0.0658,0.1494
+Kraljevica,Kvarner,cold,chibar,0.98,0.2693,0.1798,0.3468
+Kraljevica,Kvarner,cold,chi,0.99,0.0533,0.0132,0.0946
+Kraljevica,Kvarner,cold,chibar,0.99,0.2234,0.035,0.3236
+Kraljevica,Kvarner,cold,chi,0.995,0.0,0.0,0.0526
+Kraljevica,Kvarner,cold,chibar,0.995,,0.1829,0.378
+Crikvenica,Kvarner,all,chi,0.9,0.3739,0.3571,0.388
+Crikvenica,Kvarner,all,chibar,0.9,0.4017,0.3816,0.4175
+Crikvenica,Kvarner,all,chi,0.925,0.3163,0.2962,0.3304
+Crikvenica,Kvarner,all,chibar,0.925,0.3854,0.3613,0.4012
+Crikvenica,Kvarner,all,chi,0.95,0.2335,0.2114,0.2477
+Crikvenica,Kvarner,all,chibar,0.95,0.3463,0.3174,0.3647
+Crikvenica,Kvarner,all,chi,0.97,0.157,0.1359,0.1805
+Crikvenica,Kvarner,all,chibar,0.97,0.3088,0.2746,0.3439
+Crikvenica,Kvarner,all,chi,0.98,0.1068,0.0814,0.1346
+Crikvenica,Kvarner,all,chibar,0.98,0.2728,0.219,0.3224
+Crikvenica,Kvarner,all,chi,0.99,0.0584,0.026,0.0898
+Crikvenica,Kvarner,all,chibar,0.99,0.2378,0.1158,0.3133
+Crikvenica,Kvarner,all,chi,0.995,0.013,0.0,0.039
+Crikvenica,Kvarner,all,chibar,0.995,0.0996,0.0969,0.2434
+Crikvenica,Kvarner,cold,chi,0.9,0.3745,0.3566,0.3956
+Crikvenica,Kvarner,cold,chibar,0.9,0.4017,0.3811,0.4252
+Crikvenica,Kvarner,cold,chi,0.925,0.3094,0.2781,0.3231
+Crikvenica,Kvarner,cold,chibar,0.925,0.3773,0.3387,0.3933
+Crikvenica,Kvarner,cold,chi,0.95,0.2449,0.2148,0.273
+Crikvenica,Kvarner,cold,chibar,0.95,0.3608,0.3219,0.3953
+Crikvenica,Kvarner,cold,chi,0.97,0.1489,0.1154,0.1838
+Crikvenica,Kvarner,cold,chibar,0.97,0.2962,0.2383,0.3491
+Crikvenica,Kvarner,cold,chi,0.98,0.1026,0.0641,0.141
+Crikvenica,Kvarner,cold,chibar,0.98,0.2647,0.1755,0.3332
+Crikvenica,Kvarner,cold,chi,0.99,0.0513,0.0128,0.1026
+Crikvenica,Kvarner,cold,chibar,0.99,0.2163,0.0282,0.3387
+Crikvenica,Kvarner,cold,chi,0.995,0.0256,0.0,0.0769
+Crikvenica,Kvarner,cold,chibar,0.995,0.1828,0.1772,0.3484
+Senj,Kvarner,all,chi,0.9,0.3702,0.3558,0.3864
+Senj,Kvarner,all,chibar,0.9,0.3978,0.3805,0.4157
+Senj,Kvarner,all,chi,0.925,0.3118,0.2891,0.3342
+Senj,Kvarner,all,chibar,0.925,0.3795,0.3522,0.4052
+Senj,Kvarner,all,chi,0.95,0.2347,0.2143,0.2593
+Senj,Kvarner,all,chibar,0.95,0.3481,0.3206,0.3789
+Senj,Kvarner,all,chi,0.97,0.1684,0.1483,0.1941
+Senj,Kvarner,all,chibar,0.97,0.3269,0.2949,0.3633
+Senj,Kvarner,all,chi,0.98,0.1115,0.0828,0.1411
+Senj,Kvarner,all,chibar,0.98,0.2814,0.2219,0.3336
+Senj,Kvarner,all,chi,0.99,0.0769,0.0377,0.1097
+Senj,Kvarner,all,chibar,0.99,0.2852,0.1676,0.3526
+Senj,Kvarner,all,chi,0.995,0.0,0.0,0.0256
+Senj,Kvarner,all,chibar,0.995,,0.0955,0.2416
+Senj,Kvarner,cold,chi,0.9,0.3849,0.3585,0.4036
+Senj,Kvarner,cold,chibar,0.9,0.4142,0.3835,0.4345
+Senj,Kvarner,cold,chi,0.925,0.3129,0.2859,0.3407
+Senj,Kvarner,cold,chibar,0.925,0.3806,0.3488,0.413
+Senj,Kvarner,cold,chi,0.95,0.2359,0.1995,0.2616
+Senj,Kvarner,cold,chibar,0.95,0.3501,0.3005,0.3822
+Senj,Kvarner,cold,chi,0.97,0.1502,0.1186,0.189
+Senj,Kvarner,cold,chibar,0.97,0.2993,0.2432,0.3569
+Senj,Kvarner,cold,chi,0.98,0.1154,0.0764,0.1583
+Senj,Kvarner,cold,chibar,0.98,0.2892,0.2064,0.3586
+Senj,Kvarner,cold,chi,0.99,0.0385,0.0,0.0769
+Senj,Kvarner,cold,chibar,0.99,0.1718,0.0282,0.2886
+Senj,Kvarner,cold,chi,0.995,0.0,0.0,0.0
+Senj,Kvarner,cold,chibar,0.995,,,
+Cres,Kvarner,all,chi,0.9,0.4013,0.3849,0.4208
+Cres,Kvarner,all,chibar,0.9,0.4321,0.4136,0.454
+Cres,Kvarner,all,chi,0.925,0.3571,0.3344,0.3788
+Cres,Kvarner,all,chibar,0.925,0.4314,0.4052,0.4551
+Cres,Kvarner,all,chi,0.95,0.2795,0.2551,0.312
+Cres,Kvarner,all,chibar,0.95,0.4027,0.3746,0.4403
+Cres,Kvarner,all,chi,0.97,0.1983,0.1695,0.226
+Cres,Kvarner,all,chibar,0.97,0.3691,0.3276,0.4041
+Cres,Kvarner,all,chi,0.98,0.1497,0.1111,0.1873
+Cres,Kvarner,all,chibar,0.98,0.3464,0.2803,0.4001
+Cres,Kvarner,all,chi,0.99,0.1083,0.0637,0.1465
+Cres,Kvarner,all,chibar,0.99,0.3489,0.2516,0.4114
+Cres,Kvarner,all,chi,0.995,0.0513,0.0128,0.1139
+Cres,Kvarner,all,chibar,0.995,0.2821,0.0981,0.418
+Cres,Kvarner,cold,chi,0.9,0.4331,0.4046,0.4564
+Cres,Kvarner,cold,chibar,0.9,0.4666,0.435,0.492
+Cres,Kvarner,cold,chi,0.925,0.3629,0.3316,0.396
+Cres,Kvarner,cold,chibar,0.925,0.4376,0.4016,0.4732
+Cres,Kvarner,cold,chi,0.95,0.273,0.239,0.3095
+Cres,Kvarner,cold,chibar,0.95,0.3952,0.3542,0.4376
+Cres,Kvarner,cold,chi,0.97,0.217,0.1667,0.25
+Cres,Kvarner,cold,chibar,0.97,0.3931,0.3242,0.4329
+Cres,Kvarner,cold,chi,0.98,0.1474,0.1019,0.1924
+Cres,Kvarner,cold,chibar,0.98,0.3434,0.2626,0.4077
+Cres,Kvarner,cold,chi,0.99,0.0909,0.0641,0.1558
+Cres,Kvarner,cold,chibar,0.99,0.3169,0.2531,0.4265
+Cres,Kvarner,cold,chi,0.995,0.0769,0.025,0.1795
+Cres,Kvarner,cold,chibar,0.995,0.348,0.1828,0.5107
+Mali_Losinj,Kvarner,all,chi,0.9,0.3766,0.3584,0.3962
+Mali_Losinj,Kvarner,all,chibar,0.9,0.4042,0.3837,0.4259
+Mali_Losinj,Kvarner,all,chi,0.925,0.3108,0.2942,0.3351
+Mali_Losinj,Kvarner,all,chibar,0.925,0.3777,0.3581,0.4065
+Mali_Losinj,Kvarner,all,chi,0.95,0.2433,0.2198,0.2701
+Mali_Losinj,Kvarner,all,chibar,0.95,0.3589,0.3279,0.3916
+Mali_Losinj,Kvarner,all,chi,0.97,0.1801,0.1486,0.2021
+Mali_Losinj,Kvarner,all,chibar,0.97,0.3431,0.2957,0.374
+Mali_Losinj,Kvarner,all,chi,0.98,0.1246,0.0952,0.1534
+Mali_Losinj,Kvarner,all,chibar,0.98,0.3056,0.2487,0.3525
+Mali_Losinj,Kvarner,all,chi,0.99,0.0769,0.0318,0.1218
+Mali_Losinj,Kvarner,all,chibar,0.99,0.2852,0.1453,0.3731
+Mali_Losinj,Kvarner,all,chi,0.995,0.038,0.0,0.0769
+Mali_Losinj,Kvarner,all,chibar,0.995,0.2361,0.0955,0.3482
+Mali_Losinj,Kvarner,cold,chi,0.9,0.3833,0.3554,0.4054
+Mali_Losinj,Kvarner,cold,chibar,0.9,0.4128,0.3797,0.4366
+Mali_Losinj,Kvarner,cold,chi,0.925,0.3168,0.2891,0.3459
+Mali_Losinj,Kvarner,cold,chibar,0.925,0.3863,0.3521,0.4188
+Mali_Losinj,Kvarner,cold,chi,0.95,0.2423,0.2174,0.2711
+Mali_Losinj,Kvarner,cold,chibar,0.95,0.3576,0.3253,0.3933
+Mali_Losinj,Kvarner,cold,chi,0.97,0.1574,0.1282,0.2
+Mali_Losinj,Kvarner,cold,chibar,0.97,0.3096,0.2618,0.3709
+Mali_Losinj,Kvarner,cold,chi,0.98,0.1146,0.0757,0.1667
+Mali_Losinj,Kvarner,cold,chibar,0.98,0.2871,0.204,0.3723
+Mali_Losinj,Kvarner,cold,chi,0.99,0.0909,0.0385,0.141
+Mali_Losinj,Kvarner,cold,chibar,0.99,0.3169,0.1718,0.4036
+Mali_Losinj,Kvarner,cold,chi,0.995,0.0,0.0,0.0513
+Mali_Losinj,Kvarner,cold,chibar,0.995,,0.1828,0.4039
+Rab,Kvarner,all,chi,0.9,0.3796,0.3607,0.3969
+Rab,Kvarner,all,chibar,0.9,0.4079,0.3864,0.4276
+Rab,Kvarner,all,chi,0.925,0.3342,0.3152,0.3506
+Rab,Kvarner,all,chibar,0.925,0.4056,0.3836,0.4239
+Rab,Kvarner,all,chi,0.95,0.249,0.2263,0.2728
+Rab,Kvarner,all,chibar,0.95,0.3665,0.3375,0.3947
+Rab,Kvarner,all,chi,0.97,0.1847,0.1617,0.2128
+Rab,Kvarner,all,chibar,0.97,0.3499,0.3164,0.3873
+Rab,Kvarner,all,chi,0.98,0.1465,0.1118,0.172
+Rab,Kvarner,all,chibar,0.98,0.3414,0.2824,0.3793
+Rab,Kvarner,all,chi,0.99,0.0637,0.038,0.0962
+Rab,Kvarner,all,chibar,0.99,0.2516,0.1688,0.3265
+Rab,Kvarner,all,chi,0.995,0.0256,0.0,0.0519
+Rab,Kvarner,all,chibar,0.995,0.183,0.0981,0.2852
+Rab,Kvarner,cold,chi,0.9,0.3936,0.3715,0.4176
+Rab,Kvarner,cold,chibar,0.9,0.4233,0.3986,0.4504
+Rab,Kvarner,cold,chi,0.925,0.3214,0.2991,0.3536
+Rab,Kvarner,cold,chibar,0.925,0.3913,0.3642,0.4272
+Rab,Kvarner,cold,chi,0.95,0.2558,0.2251,0.2864
+Rab,Kvarner,cold,chibar,0.95,0.3747,0.3355,0.4114
+Rab,Kvarner,cold,chi,0.97,0.166,0.1325,0.2122
+Rab,Kvarner,cold,chibar,0.97,0.3226,0.2691,0.3876
+Rab,Kvarner,cold,chi,0.98,0.1282,0.0839,0.1613
+Rab,Kvarner,cold,chibar,0.98,0.3119,0.2256,0.3651
+Rab,Kvarner,cold,chi,0.99,0.0385,0.0128,0.0779
+Rab,Kvarner,cold,chibar,0.99,0.1718,0.0282,0.2886
+Rab,Kvarner,cold,chi,0.995,0.0256,0.0,0.0769
+Rab,Kvarner,cold,chibar,0.995,0.1828,0.1786,0.3481
+Novalja,N Dalmatia,all,chi,0.9,0.3905,0.3729,0.4083
+Novalja,N Dalmatia,all,chibar,0.9,0.4199,0.4001,0.4397
+Novalja,N Dalmatia,all,chi,0.925,0.3259,0.3066,0.3447
+Novalja,N Dalmatia,all,chibar,0.925,0.3956,0.373,0.4174
+Novalja,N Dalmatia,all,chi,0.95,0.246,0.22,0.2686
+Novalja,N Dalmatia,all,chibar,0.95,0.3618,0.3285,0.3907
+Novalja,N Dalmatia,all,chi,0.97,0.1663,0.1458,0.1937
+Novalja,N Dalmatia,all,chibar,0.97,0.3238,0.2911,0.3616
+Novalja,N Dalmatia,all,chi,0.98,0.1279,0.0962,0.1588
+Novalja,N Dalmatia,all,chibar,0.98,0.3115,0.2515,0.3611
+Novalja,N Dalmatia,all,chi,0.99,0.047,0.0137,0.0873
+Novalja,N Dalmatia,all,chibar,0.99,0.202,0.0352,0.3083
+Novalja,N Dalmatia,all,chi,0.995,0.0,0.0,0.0278
+Novalja,N Dalmatia,all,chibar,0.995,,0.1008,0.2496
+Novalja,N Dalmatia,cold,chi,0.9,0.3865,0.3576,0.4088
+Novalja,N Dalmatia,cold,chibar,0.9,0.4159,0.3824,0.4404
+Novalja,N Dalmatia,cold,chi,0.925,0.3058,0.2779,0.3333
+Novalja,N Dalmatia,cold,chibar,0.925,0.3722,0.3375,0.4044
+Novalja,N Dalmatia,cold,chi,0.95,0.2291,0.2039,0.2642
+Novalja,N Dalmatia,cold,chibar,0.95,0.3404,0.3062,0.3846
+Novalja,N Dalmatia,cold,chi,0.97,0.1765,0.1409,0.2076
+Novalja,N Dalmatia,cold,chibar,0.97,0.3389,0.2826,0.3805
+Novalja,N Dalmatia,cold,chi,0.98,0.1208,0.0738,0.1699
+Novalja,N Dalmatia,cold,chibar,0.98,0.2979,0.2012,0.3767
+Novalja,N Dalmatia,cold,chi,0.99,0.027,0.0,0.0564
+Novalja,N Dalmatia,cold,chibar,0.99,0.1212,0.0315,0.2601
+Novalja,N Dalmatia,cold,chi,0.995,0.0,0.0,0.0
+Novalja,N Dalmatia,cold,chibar,0.995,,,
+Pag,N Dalmatia,all,chi,0.9,0.3748,0.3547,0.3944
+Pag,N Dalmatia,all,chibar,0.9,0.4037,0.3794,0.4246
+Pag,N Dalmatia,all,chi,0.925,0.3022,0.2832,0.325
+Pag,N Dalmatia,all,chibar,0.925,0.3676,0.3452,0.395
+Pag,N Dalmatia,all,chi,0.95,0.2188,0.194,0.2407
+Pag,N Dalmatia,all,chibar,0.95,0.327,0.2924,0.3556
+Pag,N Dalmatia,all,chi,0.97,0.1345,0.1116,0.1612
+Pag,N Dalmatia,all,chibar,0.97,0.2722,0.2305,0.3152
+Pag,N Dalmatia,all,chi,0.98,0.1122,0.0802,0.1378
+Pag,N Dalmatia,all,chibar,0.98,0.281,0.2156,0.3279
+Pag,N Dalmatia,all,chi,0.99,0.0392,0.0191,0.0715
+Pag,N Dalmatia,all,chibar,0.99,0.1747,0.0766,0.272
+Pag,N Dalmatia,all,chi,0.995,0.026,0.0,0.0513
+Pag,N Dalmatia,all,chibar,0.995,0.1839,0.0976,0.2849
+Pag,N Dalmatia,cold,chi,0.9,0.3545,0.3329,0.3789
+Pag,N Dalmatia,cold,chibar,0.9,0.3813,0.3533,0.4072
+Pag,N Dalmatia,cold,chi,0.925,0.2754,0.2449,0.306
+Pag,N Dalmatia,cold,chibar,0.925,0.3365,0.2965,0.3725
+Pag,N Dalmatia,cold,chi,0.95,0.1995,0.162,0.2275
+Pag,N Dalmatia,cold,chibar,0.95,0.299,0.2444,0.3391
+Pag,N Dalmatia,cold,chi,0.97,0.1336,0.1022,0.1689
+Pag,N Dalmatia,cold,chibar,0.97,0.2693,0.2122,0.3286
+Pag,N Dalmatia,cold,chi,0.98,0.1184,0.0738,0.1474
+Pag,N Dalmatia,cold,chibar,0.98,0.295,0.204,0.3426
+Pag,N Dalmatia,cold,chi,0.99,0.0519,0.0,0.078
+Pag,N Dalmatia,cold,chibar,0.99,0.2173,0.0295,0.2908
+Pag,N Dalmatia,cold,chi,0.995,0.0,0.0,0.0304
+Pag,N Dalmatia,cold,chibar,0.995,,0.1807,0.4047
+Zadar,N Dalmatia,all,chi,0.9,0.3597,0.3412,0.3811
+Zadar,N Dalmatia,all,chibar,0.9,0.3857,0.3632,0.4096
+Zadar,N Dalmatia,all,chi,0.925,0.3036,0.2771,0.3231
+Zadar,N Dalmatia,all,chibar,0.925,0.3696,0.3372,0.3934
+Zadar,N Dalmatia,all,chi,0.95,0.2366,0.2113,0.2614
+Zadar,N Dalmatia,all,chibar,0.95,0.3509,0.3175,0.3807
+Zadar,N Dalmatia,all,chi,0.97,0.1444,0.1186,0.1699
+Zadar,N Dalmatia,all,chibar,0.97,0.2888,0.2437,0.3284
+Zadar,N Dalmatia,all,chi,0.98,0.1214,0.086,0.1492
+Zadar,N Dalmatia,all,chibar,0.98,0.2999,0.2292,0.3454
+Zadar,N Dalmatia,all,chi,0.99,0.051,0.0192,0.0759
+Zadar,N Dalmatia,all,chibar,0.99,0.2148,0.0772,0.2816
+Zadar,N Dalmatia,all,chi,0.995,0.0127,0.0,0.0513
+Zadar,N Dalmatia,all,chibar,0.995,0.0955,0.0955,0.2852
+Zadar,N Dalmatia,cold,chi,0.9,0.3669,0.3405,0.3847
+Zadar,N Dalmatia,cold,chibar,0.9,0.3929,0.3624,0.4137
+Zadar,N Dalmatia,cold,chi,0.925,0.2954,0.276,0.3197
+Zadar,N Dalmatia,cold,chibar,0.925,0.3595,0.3364,0.3893
+Zadar,N Dalmatia,cold,chi,0.95,0.2092,0.1862,0.2392
+Zadar,N Dalmatia,cold,chibar,0.95,0.3138,0.2811,0.3533
+Zadar,N Dalmatia,cold,chi,0.97,0.1368,0.1021,0.1738
+Zadar,N Dalmatia,cold,chibar,0.97,0.2766,0.2117,0.3336
+Zadar,N Dalmatia,cold,chi,0.98,0.109,0.0634,0.141
+Zadar,N Dalmatia,cold,chibar,0.98,0.2772,0.1729,0.3332
+Zadar,N Dalmatia,cold,chi,0.99,0.0519,0.013,0.0898
+Zadar,N Dalmatia,cold,chibar,0.99,0.2197,0.1082,0.3138
+Zadar,N Dalmatia,cold,chi,0.995,0.0513,0.0,0.0789
+Zadar,N Dalmatia,cold,chibar,0.995,0.2819,0.1772,0.3991
+Biograd,N Dalmatia,all,chi,0.9,0.374,0.3486,0.393
+Biograd,N Dalmatia,all,chibar,0.9,0.4009,0.3726,0.4229
+Biograd,N Dalmatia,all,chi,0.925,0.3114,0.2928,0.3339
+Biograd,N Dalmatia,all,chibar,0.925,0.3792,0.3562,0.4051
+Biograd,N Dalmatia,all,chi,0.95,0.2338,0.21,0.2572
+Biograd,N Dalmatia,all,chibar,0.95,0.347,0.315,0.3763
+Biograd,N Dalmatia,all,chi,0.97,0.1533,0.1277,0.1832
+Biograd,N Dalmatia,all,chibar,0.97,0.3032,0.2599,0.3476
+Biograd,N Dalmatia,all,chi,0.98,0.1039,0.0709,0.1302
+Biograd,N Dalmatia,all,chibar,0.98,0.267,0.1928,0.3145
+Biograd,N Dalmatia,all,chi,0.99,0.039,0.013,0.0654
+Biograd,N Dalmatia,all,chibar,0.99,0.1735,0.0298,0.2575
+Biograd,N Dalmatia,all,chi,0.995,0.013,0.0,0.0385
+Biograd,N Dalmatia,all,chibar,0.995,0.0992,0.0955,0.241
+Biograd,N Dalmatia,cold,chi,0.9,0.3698,0.3394,0.3963
+Biograd,N Dalmatia,cold,chibar,0.9,0.3953,0.3609,0.4268
+Biograd,N Dalmatia,cold,chi,0.925,0.2902,0.2668,0.314
+Biograd,N Dalmatia,cold,chibar,0.925,0.3535,0.3242,0.3824
+Biograd,N Dalmatia,cold,chi,0.95,0.2263,0.1897,0.2468
+Biograd,N Dalmatia,cold,chibar,0.95,0.3374,0.2865,0.3641
+Biograd,N Dalmatia,cold,chi,0.97,0.1478,0.103,0.1818
+Biograd,N Dalmatia,cold,chibar,0.97,0.2937,0.213,0.3463
+Biograd,N Dalmatia,cold,chi,0.98,0.0789,0.0392,0.1429
+Biograd,N Dalmatia,cold,chibar,0.98,0.2133,0.0953,0.3364
+Biograd,N Dalmatia,cold,chi,0.99,0.0263,0.0,0.0649
+Biograd,N Dalmatia,cold,chibar,0.99,0.1178,0.0291,0.2566
+Biograd,N Dalmatia,cold,chi,0.995,0.0263,0.0,0.0579
+Biograd,N Dalmatia,cold,chibar,0.995,0.1862,0.1804,0.3537
+Sibenik,N Dalmatia,all,chi,0.9,0.3689,0.3517,0.3864
+Sibenik,N Dalmatia,all,chibar,0.9,0.395,0.3755,0.4153
+Sibenik,N Dalmatia,all,chi,0.925,0.3118,0.2953,0.3356
+Sibenik,N Dalmatia,all,chibar,0.925,0.3795,0.3596,0.4071
+Sibenik,N Dalmatia,all,chi,0.95,0.2427,0.2207,0.2605
+Sibenik,N Dalmatia,all,chibar,0.95,0.3578,0.3296,0.3803
+Sibenik,N Dalmatia,all,chi,0.97,0.1365,0.1146,0.1684
+Sibenik,N Dalmatia,all,chibar,0.97,0.2761,0.2365,0.3261
+Sibenik,N Dalmatia,all,chi,0.98,0.1238,0.0987,0.1502
+Sibenik,N Dalmatia,all,chibar,0.98,0.3035,0.2564,0.3475
+Sibenik,N Dalmatia,all,chi,0.99,0.0637,0.0316,0.0892
+Sibenik,N Dalmatia,all,chibar,0.99,0.2516,0.1423,0.3116
+Sibenik,N Dalmatia,all,chi,0.995,0.0253,0.0,0.0633
+Sibenik,N Dalmatia,all,chibar,0.995,0.1802,0.0955,0.3165
+Sibenik,N Dalmatia,cold,chi,0.9,0.367,0.3402,0.388
+Sibenik,N Dalmatia,cold,chibar,0.9,0.3938,0.3625,0.418
+Sibenik,N Dalmatia,cold,chi,0.925,0.3099,0.2855,0.3452
+Sibenik,N Dalmatia,cold,chibar,0.925,0.3782,0.3473,0.4177
+Sibenik,N Dalmatia,cold,chi,0.95,0.2194,0.1855,0.2526
+Sibenik,N Dalmatia,cold,chibar,0.95,0.3276,0.2815,0.3707
+Sibenik,N Dalmatia,cold,chi,0.97,0.1574,0.1149,0.1992
+Sibenik,N Dalmatia,cold,chibar,0.97,0.3096,0.2369,0.3701
+Sibenik,N Dalmatia,cold,chi,0.98,0.1026,0.0701,0.1513
+Sibenik,N Dalmatia,cold,chibar,0.98,0.2647,0.1906,0.3489
+Sibenik,N Dalmatia,cold,chi,0.99,0.0513,0.0253,0.1039
+Sibenik,N Dalmatia,cold,chibar,0.99,0.2163,0.1136,0.3424
+Sibenik,N Dalmatia,cold,chi,0.995,0.0513,0.0,0.1053
+Sibenik,N Dalmatia,cold,chibar,0.995,0.2819,0.1828,0.406
+Skradin,N Dalmatia,all,chi,0.9,0.3692,0.3498,0.3945
+Skradin,N Dalmatia,all,chibar,0.9,0.3982,0.3735,0.4252
+Skradin,N Dalmatia,all,chi,0.925,0.3091,0.2845,0.3365
+Skradin,N Dalmatia,all,chibar,0.925,0.3773,0.3468,0.408
+Skradin,N Dalmatia,all,chi,0.95,0.235,0.2057,0.2565
+Skradin,N Dalmatia,all,chibar,0.95,0.3483,0.3088,0.3752
+Skradin,N Dalmatia,all,chi,0.97,0.1555,0.1252,0.1844
+Skradin,N Dalmatia,all,chibar,0.97,0.3057,0.2557,0.3495
+Skradin,N Dalmatia,all,chi,0.98,0.1148,0.0879,0.1504
+Skradin,N Dalmatia,all,chibar,0.98,0.2881,0.2336,0.3481
+Skradin,N Dalmatia,all,chi,0.99,0.0588,0.0196,0.0927
+Skradin,N Dalmatia,all,chibar,0.99,0.2384,0.079,0.3201
+Skradin,N Dalmatia,all,chi,0.995,0.0253,0.0,0.0533
+Skradin,N Dalmatia,all,chibar,0.995,0.178,0.0981,0.2941
+Skradin,N Dalmatia,cold,chi,0.9,0.3529,0.3294,0.3781
+Skradin,N Dalmatia,cold,chibar,0.9,0.3777,0.3491,0.4058
+Skradin,N Dalmatia,cold,chi,0.925,0.295,0.2665,0.3209
+Skradin,N Dalmatia,cold,chibar,0.925,0.3621,0.3237,0.3909
+Skradin,N Dalmatia,cold,chi,0.95,0.2175,0.1913,0.2541
+Skradin,N Dalmatia,cold,chibar,0.95,0.3251,0.2879,0.3725
+Skradin,N Dalmatia,cold,chi,0.97,0.1644,0.1244,0.2133
+Skradin,N Dalmatia,cold,chibar,0.97,0.321,0.2556,0.3876
+Skradin,N Dalmatia,cold,chi,0.98,0.1141,0.0717,0.1601
+Skradin,N Dalmatia,cold,chibar,0.98,0.2876,0.1953,0.3634
+Skradin,N Dalmatia,cold,chi,0.99,0.0541,0.0132,0.1096
+Skradin,N Dalmatia,cold,chibar,0.99,0.2262,0.0334,0.3533
+Skradin,N Dalmatia,cold,chi,0.995,0.027,0.0,0.0811
+Skradin,N Dalmatia,cold,chibar,0.995,0.1911,0.1846,0.3606
+Split,C Dalmatia,all,chi,0.9,0.3764,0.3568,0.3929
+Split,C Dalmatia,all,chibar,0.9,0.4033,0.3815,0.423
+Split,C Dalmatia,all,chi,0.925,0.297,0.275,0.3224
+Split,C Dalmatia,all,chibar,0.925,0.3622,0.3348,0.3923
+Split,C Dalmatia,all,chi,0.95,0.2328,0.2056,0.2577
+Split,C Dalmatia,all,chibar,0.95,0.3453,0.3093,0.3771
+Split,C Dalmatia,all,chi,0.97,0.1568,0.126,0.1847
+Split,C Dalmatia,all,chibar,0.97,0.3083,0.2567,0.3499
+Split,C Dalmatia,all,chi,0.98,0.1146,0.0833,0.1465
+Split,C Dalmatia,all,chibar,0.98,0.2873,0.2239,0.3414
+Split,C Dalmatia,all,chi,0.99,0.0696,0.0382,0.109
+Split,C Dalmatia,all,chibar,0.99,0.2663,0.1703,0.3509
+Split,C Dalmatia,all,chi,0.995,0.0,0.0,0.0375
+Split,C Dalmatia,all,chibar,0.995,,0.0955,0.2807
+Split,C Dalmatia,cold,chi,0.9,0.344,0.3193,0.3731
+Split,C Dalmatia,cold,chibar,0.9,0.3678,0.3372,0.4002
+Split,C Dalmatia,cold,chi,0.925,0.2765,0.2504,0.3099
+Split,C Dalmatia,cold,chibar,0.925,0.3371,0.3035,0.3775
+Split,C Dalmatia,cold,chi,0.95,0.2199,0.1837,0.2456
+Split,C Dalmatia,cold,chibar,0.95,0.3288,0.2774,0.3617
+Split,C Dalmatia,cold,chi,0.97,0.1416,0.1021,0.1711
+Split,C Dalmatia,cold,chibar,0.97,0.2854,0.2117,0.3307
+Split,C Dalmatia,cold,chi,0.98,0.1154,0.0709,0.1529
+Split,C Dalmatia,cold,chibar,0.98,0.2892,0.1944,0.3511
+Split,C Dalmatia,cold,chi,0.99,0.0769,0.0256,0.1299
+Split,C Dalmatia,cold,chibar,0.99,0.285,0.1144,0.3874
+Split,C Dalmatia,cold,chi,0.995,0.0,0.0,0.0
+Split,C Dalmatia,cold,chibar,0.995,,0.184,0.2683
+Supetar,C Dalmatia,all,chi,0.9,0.3922,0.3709,0.4115
+Supetar,C Dalmatia,all,chibar,0.9,0.4224,0.3971,0.4433
+Supetar,C Dalmatia,all,chi,0.925,0.3441,0.3171,0.3651
+Supetar,C Dalmatia,all,chibar,0.925,0.4168,0.3852,0.4402
+Supetar,C Dalmatia,all,chi,0.95,0.289,0.2591,0.3158
+Supetar,C Dalmatia,all,chibar,0.95,0.4143,0.3785,0.4448
+Supetar,C Dalmatia,all,chi,0.97,0.1996,0.1723,0.2239
+Supetar,C Dalmatia,all,chibar,0.97,0.37,0.3323,0.402
+Supetar,C Dalmatia,all,chi,0.98,0.1374,0.1108,0.1757
+Supetar,C Dalmatia,all,chibar,0.98,0.3269,0.2805,0.3844
+Supetar,C Dalmatia,all,chi,0.99,0.1218,0.0892,0.1743
+Supetar,C Dalmatia,all,chibar,0.99,0.3729,0.3114,0.4509
+Supetar,C Dalmatia,all,chi,0.995,0.0513,0.0128,0.1026
+Supetar,C Dalmatia,all,chibar,0.995,0.2819,0.0981,0.3991
+Supetar,C Dalmatia,cold,chi,0.9,0.3985,0.3708,0.4299
+Supetar,C Dalmatia,cold,chibar,0.9,0.429,0.3971,0.4643
+Supetar,C Dalmatia,cold,chi,0.925,0.356,0.3158,0.3863
+Supetar,C Dalmatia,cold,chibar,0.925,0.43,0.3836,0.4634
+Supetar,C Dalmatia,cold,chi,0.95,0.259,0.2245,0.2957
+Supetar,C Dalmatia,cold,chibar,0.95,0.379,0.3344,0.4227
+Supetar,C Dalmatia,cold,chi,0.97,0.1872,0.1416,0.2155
+Supetar,C Dalmatia,cold,chibar,0.97,0.3534,0.2853,0.3923
+Supetar,C Dalmatia,cold,chi,0.98,0.1667,0.1218,0.2115
+Supetar,C Dalmatia,cold,chibar,0.98,0.3722,0.3007,0.432
+Supetar,C Dalmatia,cold,chi,0.99,0.0779,0.039,0.1429
+Supetar,C Dalmatia,cold,chibar,0.99,0.2886,0.1751,0.4073
+Supetar,C Dalmatia,cold,chi,0.995,0.0256,0.0,0.0769
+Supetar,C Dalmatia,cold,chibar,0.995,0.1828,0.1772,0.3546
+Hvar,C Dalmatia,all,chi,0.9,0.3617,0.3435,0.3852
+Hvar,C Dalmatia,all,chibar,0.9,0.387,0.3652,0.4134
+Hvar,C Dalmatia,all,chi,0.925,0.286,0.2707,0.3127
+Hvar,C Dalmatia,all,chibar,0.925,0.3477,0.3293,0.3804
+Hvar,C Dalmatia,all,chi,0.95,0.219,0.1914,0.2427
+Hvar,C Dalmatia,all,chibar,0.95,0.3279,0.2888,0.3578
+Hvar,C Dalmatia,all,chi,0.97,0.1468,0.1253,0.1716
+Hvar,C Dalmatia,all,chibar,0.97,0.293,0.256,0.3315
+Hvar,C Dalmatia,all,chi,0.98,0.1019,0.0793,0.121
+Hvar,C Dalmatia,all,chibar,0.98,0.2629,0.2134,0.2989
+Hvar,C Dalmatia,all,chi,0.99,0.0449,0.0256,0.0769
+Hvar,C Dalmatia,all,chibar,0.99,0.1954,0.1145,0.2852
+Hvar,C Dalmatia,all,chi,0.995,0.0256,0.0,0.0625
+Hvar,C Dalmatia,all,chibar,0.995,0.183,0.0955,0.3145
+Hvar,C Dalmatia,cold,chi,0.9,0.3138,0.2882,0.3499
+Hvar,C Dalmatia,cold,chibar,0.9,0.3302,0.2985,0.3732
+Hvar,C Dalmatia,cold,chi,0.925,0.2444,0.216,0.2772
+Hvar,C Dalmatia,cold,chibar,0.925,0.2963,0.2565,0.3375
+Hvar,C Dalmatia,cold,chi,0.95,0.1893,0.1611,0.2168
+Hvar,C Dalmatia,cold,chibar,0.95,0.2859,0.243,0.3242
+Hvar,C Dalmatia,cold,chi,0.97,0.1191,0.0948,0.1617
+Hvar,C Dalmatia,cold,chibar,0.97,0.2448,0.198,0.3161
+Hvar,C Dalmatia,cold,chi,0.98,0.0839,0.0513,0.1147
+Hvar,C Dalmatia,cold,chibar,0.98,0.2257,0.1374,0.2872
+Hvar,C Dalmatia,cold,chi,0.99,0.0256,0.0,0.0641
+Hvar,C Dalmatia,cold,chibar,0.99,0.1144,0.0282,0.2532
+Hvar,C Dalmatia,cold,chi,0.995,0.0256,0.0,0.0769
+Hvar,C Dalmatia,cold,chibar,0.995,0.1828,0.1828,0.3988
+Jelsa,C Dalmatia,all,chi,0.9,0.3682,0.3438,0.387
+Jelsa,C Dalmatia,all,chibar,0.9,0.3954,0.3667,0.4165
+Jelsa,C Dalmatia,all,chi,0.925,0.2999,0.2769,0.3297
+Jelsa,C Dalmatia,all,chibar,0.925,0.3662,0.3377,0.4003
+Jelsa,C Dalmatia,all,chi,0.95,0.2333,0.2077,0.2637
+Jelsa,C Dalmatia,all,chibar,0.95,0.3465,0.312,0.3836
+Jelsa,C Dalmatia,all,chi,0.97,0.1525,0.1315,0.1784
+Jelsa,C Dalmatia,all,chibar,0.97,0.3012,0.2678,0.3409
+Jelsa,C Dalmatia,all,chi,0.98,0.115,0.0906,0.146
+Jelsa,C Dalmatia,all,chibar,0.98,0.2879,0.2398,0.3404
+Jelsa,C Dalmatia,all,chi,0.99,0.0581,0.0382,0.0903
+Jelsa,C Dalmatia,all,chibar,0.99,0.237,0.17,0.3149
+Jelsa,C Dalmatia,all,chi,0.995,0.0256,0.0,0.0519
+Jelsa,C Dalmatia,all,chibar,0.995,0.1827,0.0955,0.2849
+Jelsa,C Dalmatia,cold,chi,0.9,0.3325,0.2989,0.3576
+Jelsa,C Dalmatia,cold,chibar,0.9,0.3534,0.312,0.3827
+Jelsa,C Dalmatia,cold,chi,0.925,0.2663,0.2337,0.2966
+Jelsa,C Dalmatia,cold,chibar,0.925,0.3242,0.281,0.3613
+Jelsa,C Dalmatia,cold,chi,0.95,0.1851,0.1532,0.2083
+Jelsa,C Dalmatia,cold,chibar,0.95,0.2794,0.2303,0.3127
+Jelsa,C Dalmatia,cold,chi,0.97,0.1422,0.1025,0.1724
+Jelsa,C Dalmatia,cold,chibar,0.97,0.2859,0.2126,0.3321
+Jelsa,C Dalmatia,cold,chi,0.98,0.0903,0.058,0.1282
+Jelsa,C Dalmatia,cold,chibar,0.98,0.2391,0.1572,0.312
+Jelsa,C Dalmatia,cold,chi,0.99,0.0519,0.013,0.1039
+Jelsa,C Dalmatia,cold,chibar,0.99,0.2189,0.0303,0.3417
+Jelsa,C Dalmatia,cold,chi,0.995,0.0,0.0,0.0263
+Jelsa,C Dalmatia,cold,chibar,0.995,,0.1815,0.2876
+Komiza,C Dalmatia,all,chi,0.9,0.3396,0.3181,0.3597
+Komiza,C Dalmatia,all,chibar,0.9,0.3622,0.3358,0.3849
+Komiza,C Dalmatia,all,chi,0.925,0.2698,0.2462,0.2913
+Komiza,C Dalmatia,all,chibar,0.925,0.3291,0.2976,0.3547
+Komiza,C Dalmatia,all,chi,0.95,0.1888,0.1605,0.2168
+Komiza,C Dalmatia,all,chibar,0.95,0.2854,0.2417,0.3243
+Komiza,C Dalmatia,all,chi,0.97,0.1255,0.1,0.1565
+Komiza,C Dalmatia,all,chibar,0.97,0.2565,0.2072,0.3085
+Komiza,C Dalmatia,all,chi,0.98,0.0879,0.0654,0.1147
+Komiza,C Dalmatia,all,chibar,0.98,0.2339,0.1792,0.2874
+Komiza,C Dalmatia,all,chi,0.99,0.039,0.0196,0.0779
+Komiza,C Dalmatia,all,chibar,0.99,0.1732,0.079,0.287
+Komiza,C Dalmatia,all,chi,0.995,0.026,0.0,0.0641
+Komiza,C Dalmatia,all,chibar,0.995,0.1841,0.0976,0.3192
+Komiza,C Dalmatia,cold,chi,0.9,0.2861,0.2579,0.3121
+Komiza,C Dalmatia,cold,chibar,0.9,0.2956,0.2598,0.3288
+Komiza,C Dalmatia,cold,chi,0.925,0.2318,0.1934,0.2621
+Komiza,C Dalmatia,cold,chibar,0.925,0.278,0.2247,0.3189
+Komiza,C Dalmatia,cold,chi,0.95,0.1593,0.1282,0.1899
+Komiza,C Dalmatia,cold,chibar,0.95,0.2402,0.1868,0.2875
+Komiza,C Dalmatia,cold,chi,0.97,0.0957,0.0658,0.1288
+Komiza,C Dalmatia,cold,chibar,0.97,0.1984,0.126,0.2618
+Komiza,C Dalmatia,cold,chi,0.98,0.085,0.0449,0.1176
+Komiza,C Dalmatia,cold,chibar,0.98,0.2274,0.1152,0.2933
+Komiza,C Dalmatia,cold,chi,0.99,0.039,0.0128,0.0779
+Komiza,C Dalmatia,cold,chibar,0.99,0.173,0.0299,0.2877
+Komiza,C Dalmatia,cold,chi,0.995,0.0,0.0,0.027
+Komiza,C Dalmatia,cold,chibar,0.995,,0.1808,0.343
+Makarska,C Dalmatia,all,chi,0.9,0.3962,0.3735,0.4139
+Makarska,C Dalmatia,all,chibar,0.9,0.4263,0.4011,0.4459
+Makarska,C Dalmatia,all,chi,0.925,0.3447,0.317,0.3668
+Makarska,C Dalmatia,all,chibar,0.925,0.417,0.386,0.4419
+Makarska,C Dalmatia,all,chi,0.95,0.2837,0.2496,0.311
+Makarska,C Dalmatia,all,chibar,0.95,0.4075,0.366,0.4392
+Makarska,C Dalmatia,all,chi,0.97,0.2,0.1759,0.2313
+Makarska,C Dalmatia,all,chibar,0.97,0.3702,0.3369,0.4109
+Makarska,C Dalmatia,all,chi,0.98,0.1494,0.1238,0.1791
+Makarska,C Dalmatia,all,chibar,0.98,0.3448,0.3037,0.3891
+Makarska,C Dalmatia,all,chi,0.99,0.1053,0.0641,0.1419
+Makarska,C Dalmatia,all,chibar,0.99,0.3437,0.2528,0.4047
+Makarska,C Dalmatia,all,chi,0.995,0.0526,0.013,0.096
+Makarska,C Dalmatia,all,chibar,0.995,0.2859,0.1017,0.3884
+Makarska,C Dalmatia,cold,chi,0.9,0.3806,0.3518,0.4098
+Makarska,C Dalmatia,cold,chibar,0.9,0.4091,0.3753,0.4416
+Makarska,C Dalmatia,cold,chi,0.925,0.3345,0.2986,0.3596
+Makarska,C Dalmatia,cold,chibar,0.925,0.4051,0.3642,0.4331
+Makarska,C Dalmatia,cold,chi,0.95,0.2493,0.2225,0.2745
+Makarska,C Dalmatia,cold,chibar,0.95,0.3666,0.3322,0.3972
+Makarska,C Dalmatia,cold,chi,0.97,0.1565,0.1353,0.2035
+Makarska,C Dalmatia,cold,chibar,0.97,0.3075,0.2733,0.3757
+Makarska,C Dalmatia,cold,chi,0.98,0.125,0.0839,0.1677
+Makarska,C Dalmatia,cold,chibar,0.98,0.3063,0.2246,0.3724
+Makarska,C Dalmatia,cold,chi,0.99,0.0789,0.0263,0.12
+Makarska,C Dalmatia,cold,chibar,0.99,0.2896,0.1205,0.3704
+Makarska,C Dalmatia,cold,chi,0.995,0.0526,0.0,0.1081
+Makarska,C Dalmatia,cold,chibar,0.995,0.2859,0.1848,0.4119
+Korcula,S Dalmatia,all,chi,0.9,0.3674,0.3452,0.3908
+Korcula,S Dalmatia,all,chibar,0.9,0.3943,0.3679,0.4202
+Korcula,S Dalmatia,all,chi,0.925,0.3216,0.2975,0.3424
+Korcula,S Dalmatia,all,chibar,0.925,0.3911,0.3625,0.4152
+Korcula,S Dalmatia,all,chi,0.95,0.2429,0.2189,0.2713
+Korcula,S Dalmatia,all,chibar,0.95,0.3585,0.3274,0.3931
+Korcula,S Dalmatia,all,chi,0.97,0.1616,0.1368,0.1917
+Korcula,S Dalmatia,all,chibar,0.97,0.3163,0.2753,0.3599
+Korcula,S Dalmatia,all,chi,0.98,0.1104,0.0844,0.1424
+Korcula,S Dalmatia,all,chibar,0.98,0.28,0.2272,0.3352
+Korcula,S Dalmatia,all,chi,0.99,0.0455,0.0199,0.0774
+Korcula,S Dalmatia,all,chibar,0.99,0.1974,0.0833,0.2855
+Korcula,S Dalmatia,all,chi,0.995,0.0,0.0,0.0
+Korcula,S Dalmatia,all,chibar,0.995,,0.0933,0.1851
+Korcula,S Dalmatia,cold,chi,0.9,0.3425,0.3139,0.3676
+Korcula,S Dalmatia,cold,chibar,0.9,0.3657,0.3302,0.3937
+Korcula,S Dalmatia,cold,chi,0.925,0.2974,0.2605,0.3286
+Korcula,S Dalmatia,cold,chibar,0.925,0.362,0.3162,0.3981
+Korcula,S Dalmatia,cold,chi,0.95,0.2037,0.1654,0.2421
+Korcula,S Dalmatia,cold,chibar,0.95,0.3081,0.25,0.3571
+Korcula,S Dalmatia,cold,chi,0.97,0.131,0.0904,0.171
+Korcula,S Dalmatia,cold,chibar,0.97,0.2665,0.1868,0.3307
+Korcula,S Dalmatia,cold,chi,0.98,0.0987,0.0636,0.1477
+Korcula,S Dalmatia,cold,chibar,0.98,0.2571,0.1732,0.3435
+Korcula,S Dalmatia,cold,chi,0.99,0.0132,0.0,0.0513
+Korcula,S Dalmatia,cold,chibar,0.99,0.0315,0.0284,0.2214
+Korcula,S Dalmatia,cold,chi,0.995,0.0,0.0,0.0
+Korcula,S Dalmatia,cold,chibar,0.995,,,
+Ploce,S Dalmatia,all,chi,0.9,0.3883,0.3612,0.4119
+Ploce,S Dalmatia,all,chibar,0.9,0.4175,0.3875,0.4443
+Ploce,S Dalmatia,all,chi,0.925,0.3387,0.305,0.36
+Ploce,S Dalmatia,all,chibar,0.925,0.4105,0.3714,0.4347
+Ploce,S Dalmatia,all,chi,0.95,0.2803,0.2468,0.3012
+Ploce,S Dalmatia,all,chibar,0.95,0.4039,0.3632,0.4277
+Ploce,S Dalmatia,all,chi,0.97,0.1839,0.1479,0.2187
+Ploce,S Dalmatia,all,chibar,0.97,0.3483,0.2941,0.3952
+Ploce,S Dalmatia,all,chi,0.98,0.115,0.0955,0.1561
+Ploce,S Dalmatia,all,chibar,0.98,0.2884,0.2497,0.3561
+Ploce,S Dalmatia,all,chi,0.99,0.0701,0.0384,0.1083
+Ploce,S Dalmatia,all,chibar,0.99,0.2681,0.1719,0.3489
+Ploce,S Dalmatia,all,chi,0.995,0.0385,0.0,0.0769
+Ploce,S Dalmatia,all,chibar,0.995,0.239,0.0955,0.3482
+Ploce,S Dalmatia,cold,chi,0.9,0.3602,0.3389,0.3928
+Ploce,S Dalmatia,cold,chibar,0.9,0.3857,0.3609,0.4227
+Ploce,S Dalmatia,cold,chi,0.925,0.3094,0.2862,0.3379
+Ploce,S Dalmatia,cold,chibar,0.925,0.3773,0.3488,0.4099
+Ploce,S Dalmatia,cold,chi,0.95,0.2225,0.182,0.259
+Ploce,S Dalmatia,cold,chibar,0.95,0.3322,0.2752,0.379
+Ploce,S Dalmatia,cold,chi,0.97,0.1319,0.097,0.1787
+Ploce,S Dalmatia,cold,chibar,0.97,0.2677,0.201,0.3413
+Ploce,S Dalmatia,cold,chi,0.98,0.0949,0.0573,0.1494
+Ploce,S Dalmatia,cold,chibar,0.98,0.2476,0.1552,0.3477
+Ploce,S Dalmatia,cold,chi,0.99,0.0779,0.0256,0.1154
+Ploce,S Dalmatia,cold,chibar,0.99,0.2886,0.1144,0.362
+Ploce,S Dalmatia,cold,chi,0.995,0.0,0.0,0.0
+Ploce,S Dalmatia,cold,chibar,0.995,,0.1828,0.3397
+Dubrovnik,S Dalmatia,all,chi,0.9,0.3821,0.363,0.4001
+Dubrovnik,S Dalmatia,all,chibar,0.9,0.4113,0.3891,0.4312
+Dubrovnik,S Dalmatia,all,chi,0.925,0.3176,0.2952,0.3413
+Dubrovnik,S Dalmatia,all,chibar,0.925,0.3853,0.3598,0.4133
+Dubrovnik,S Dalmatia,all,chi,0.95,0.2318,0.1995,0.2561
+Dubrovnik,S Dalmatia,all,chibar,0.95,0.3442,0.3004,0.3748
+Dubrovnik,S Dalmatia,all,chi,0.97,0.1316,0.1002,0.1589
+Dubrovnik,S Dalmatia,all,chibar,0.97,0.2673,0.2084,0.3117
+Dubrovnik,S Dalmatia,all,chi,0.98,0.0863,0.0671,0.1086
+Dubrovnik,S Dalmatia,all,chibar,0.98,0.2302,0.1835,0.2764
+Dubrovnik,S Dalmatia,all,chi,0.99,0.0255,0.0064,0.051
+Dubrovnik,S Dalmatia,all,chibar,0.99,0.113,-0.044,0.2157
+Dubrovnik,S Dalmatia,all,chi,0.995,0.0253,0.0,0.0513
+Dubrovnik,S Dalmatia,all,chibar,0.995,0.1802,0.0955,0.2852
+Dubrovnik,S Dalmatia,cold,chi,0.9,0.3363,0.3145,0.3666
+Dubrovnik,S Dalmatia,cold,chibar,0.9,0.3572,0.3317,0.393
+Dubrovnik,S Dalmatia,cold,chi,0.925,0.2721,0.2389,0.3009
+Dubrovnik,S Dalmatia,cold,chibar,0.925,0.331,0.2884,0.3673
+Dubrovnik,S Dalmatia,cold,chi,0.95,0.1586,0.1359,0.1944
+Dubrovnik,S Dalmatia,cold,chibar,0.95,0.2389,0.201,0.2933
+Dubrovnik,S Dalmatia,cold,chi,0.97,0.1013,0.0723,0.1319
+Dubrovnik,S Dalmatia,cold,chibar,0.97,0.2088,0.1437,0.2678
+Dubrovnik,S Dalmatia,cold,chi,0.98,0.0705,0.0385,0.1013
+Dubrovnik,S Dalmatia,cold,chibar,0.98,0.1925,0.0918,0.2607
+Dubrovnik,S Dalmatia,cold,chi,0.99,0.0385,0.0127,0.0779
+Dubrovnik,S Dalmatia,cold,chibar,0.99,0.1718,0.0282,0.2886
+Dubrovnik,S Dalmatia,cold,chi,0.995,0.0256,0.0,0.0526
+Dubrovnik,S Dalmatia,cold,chibar,0.995,0.1828,0.1772,0.348

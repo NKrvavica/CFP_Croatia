@@ -1,0 +1,13 @@
+block_years,component,n_local_sig,local_sig,p_field_count,mean_dln,p_field_mean
+1,rain,1,Supetar,0.4045,0.001,0.9905
+1,surge,0,,1.0,-0.092,0.335
+1,dependence,4,Crikvenica;Senj;Mali_Losinj;Zadar,0.034,0.189,0.0045
+1,joint,2,Crikvenica;Senj,0.18,0.098,0.3815
+5,rain,1,Supetar,0.434,0.001,0.993
+5,surge,0,,1.0,-0.092,0.4025
+5,dependence,4,Crikvenica;Senj;Mali_Losinj;Zadar,0.0555,0.189,0.021
+5,joint,2,Crikvenica;Senj,0.169,0.098,0.368
+10,rain,1,Crikvenica,0.431,0.001,0.989
+10,surge,0,,1.0,-0.092,0.4425
+10,dependence,3,Crikvenica;Senj;Mali_Losinj,0.1015,0.189,0.035
+10,joint,2,Crikvenica;Senj,0.1715,0.098,0.2945

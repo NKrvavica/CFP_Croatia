@@ -1,0 +1,16 @@
+contrast,mean_CEP_pct,ci05,ci95,p_one_sided
+Istria,3.64,1.73,6.52,
+Kvarner,2.24,1.24,3.07,
+N Dalmatia,2.29,1.32,3.34,
+C Dalmatia,2.99,1.95,4.01,
+S Dalmatia,1.88,0.85,2.93,
+Istria / Kvarner,1.63,1.0,2.88,0.056
+Istria / N Dalmatia,1.59,0.92,2.89,0.092
+Istria / C Dalmatia,1.22,0.63,2.15,0.284
+Istria / S Dalmatia,1.94,0.95,4.63,0.058
+Kvarner / N Dalmatia,0.98,0.57,1.5,0.418
+Kvarner / C Dalmatia,0.75,0.43,1.13,0.114
+Kvarner / S Dalmatia,1.19,0.66,2.33,0.334
+N Dalmatia / C Dalmatia,0.76,0.5,1.13,0.132
+N Dalmatia / S Dalmatia,1.22,0.76,2.3,0.24
+C Dalmatia / S Dalmatia,1.59,1.0,3.07,0.05

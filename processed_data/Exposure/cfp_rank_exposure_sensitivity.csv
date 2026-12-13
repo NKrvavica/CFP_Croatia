@@ -1,0 +1,7 @@
+variant,spearman_vs_main,n_same_rank,n_within_2_ranks,top3
+"GM of B,R",0.999,22,26,"Rijeka, Zadar, Umag"
+"A,B,R mean",0.983,14,24,"Rijeka, Zadar, Umag"
+threshold 3 m,0.987,12,25,"Rijeka, Zadar, Pula"
+threshold 4 m,0.99,14,25,"Rijeka, Zadar, Umag"
+threshold 6 m,0.992,17,25,"Rijeka, Zadar, Umag"
+threshold 7 m,0.992,17,25,"Rijeka, Zadar, Umag"

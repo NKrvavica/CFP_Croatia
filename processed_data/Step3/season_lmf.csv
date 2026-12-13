@@ -1,0 +1,53 @@
+location,region,season,LMF,n_joint
+Umag,Istria,cold,5.43,101
+Umag,Istria,warm,3.5,66
+Porec,Istria,cold,5.18,101
+Porec,Istria,warm,3.21,63
+Rovinj,Istria,cold,5.34,100
+Rovinj,Istria,warm,3.66,70
+Pula,Istria,cold,5.21,101
+Pula,Istria,warm,3.68,72
+Rijeka,Kvarner,cold,5.51,108
+Rijeka,Kvarner,warm,4.34,85
+Kraljevica,Kvarner,cold,4.99,94
+Kraljevica,Kvarner,warm,4.51,88
+Crikvenica,Kvarner,cold,4.9,96
+Crikvenica,Kvarner,warm,4.16,79
+Senj,Kvarner,cold,4.72,92
+Senj,Kvarner,warm,4.71,92
+Cres,Kvarner,cold,5.46,107
+Cres,Kvarner,warm,4.22,83
+Mali_Losinj,Kvarner,cold,4.86,95
+Mali_Losinj,Kvarner,warm,3.89,76
+Rab,Kvarner,cold,5.1,100
+Rab,Kvarner,warm,4.38,86
+Novalja,N Dalmatia,cold,4.63,86
+Novalja,N Dalmatia,warm,4.75,88
+Pag,N Dalmatia,cold,4.08,76
+Pag,N Dalmatia,warm,4.47,85
+Zadar,N Dalmatia,cold,4.18,82
+Zadar,N Dalmatia,warm,3.84,75
+Biograd,N Dalmatia,cold,4.52,86
+Biograd,N Dalmatia,warm,4.47,87
+Sibenik,N Dalmatia,cold,4.39,86
+Sibenik,N Dalmatia,warm,4.37,86
+Skradin,N Dalmatia,cold,4.35,82
+Skradin,N Dalmatia,warm,4.42,86
+Split,C Dalmatia,cold,4.4,86
+Split,C Dalmatia,warm,4.14,81
+Supetar,C Dalmatia,cold,5.17,101
+Supetar,C Dalmatia,warm,4.3,83
+Hvar,C Dalmatia,cold,3.77,74
+Hvar,C Dalmatia,warm,3.68,72
+Jelsa,C Dalmatia,cold,3.71,72
+Jelsa,C Dalmatia,warm,4.77,93
+Komiza,C Dalmatia,cold,3.19,61
+Komiza,C Dalmatia,warm,4.04,78
+Makarska,C Dalmatia,cold,4.98,95
+Makarska,C Dalmatia,warm,4.94,94
+Korcula,S Dalmatia,cold,4.07,77
+Korcula,S Dalmatia,warm,4.67,91
+Ploce,S Dalmatia,cold,4.45,87
+Ploce,S Dalmatia,warm,4.57,89
+Dubrovnik,S Dalmatia,cold,3.18,62
+Dubrovnik,S Dalmatia,warm,5.12,101

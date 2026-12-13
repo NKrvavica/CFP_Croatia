@@ -1,0 +1,53 @@
+location,region,season,eta,eta_q05,eta_q95,tau_sel_step2,class
+Umag,Istria,all,0.63,0.558,0.693,0.11,asymptotically independent
+Umag,Istria,cold,0.73,0.642,0.804,0.11,asymptotically independent
+Porec,Istria,all,0.651,0.577,0.71,0.088,asymptotically independent
+Porec,Istria,cold,0.72,0.623,0.815,0.088,asymptotically independent
+Rovinj,Istria,all,0.684,0.621,0.74,0.121,asymptotically independent
+Rovinj,Istria,cold,0.736,0.645,0.828,0.121,asymptotically independent
+Pula,Istria,all,0.647,0.598,0.703,0.12,asymptotically independent
+Pula,Istria,cold,0.651,0.573,0.733,0.12,asymptotically independent
+Rijeka,Kvarner,all,0.627,0.579,0.671,0.052,asymptotically independent
+Rijeka,Kvarner,cold,0.605,0.532,0.676,0.052,asymptotically independent
+Kraljevica,Kvarner,all,0.58,0.537,0.625,0.039,asymptotically independent
+Kraljevica,Kvarner,cold,0.561,0.494,0.634,0.039,asymptotically independent
+Crikvenica,Kvarner,all,0.562,0.519,0.613,0.063,asymptotically independent
+Crikvenica,Kvarner,cold,0.607,0.527,0.664,0.063,asymptotically independent
+Senj,Kvarner,all,0.577,0.54,0.634,0.018,asymptotically independent
+Senj,Kvarner,cold,0.523,0.48,0.584,0.018,asymptotically independent
+Cres,Kvarner,all,0.633,0.569,0.695,0.098,asymptotically independent
+Cres,Kvarner,cold,0.649,0.563,0.728,0.098,asymptotically independent
+Mali_Losinj,Kvarner,all,0.61,0.546,0.652,0.106,asymptotically independent
+Mali_Losinj,Kvarner,cold,0.565,0.504,0.658,0.106,asymptotically independent
+Rab,Kvarner,all,0.587,0.54,0.636,0.075,asymptotically independent
+Rab,Kvarner,cold,0.609,0.534,0.67,0.075,asymptotically independent
+Novalja,N Dalmatia,all,0.568,0.528,0.605,-0.01,asymptotically independent
+Novalja,N Dalmatia,cold,0.595,0.525,0.646,-0.01,asymptotically independent
+Pag,N Dalmatia,all,0.552,0.508,0.601,0.103,asymptotically independent
+Pag,N Dalmatia,cold,0.562,0.485,0.621,0.103,asymptotically independent
+Zadar,N Dalmatia,all,0.576,0.536,0.624,0.043,asymptotically independent
+Zadar,N Dalmatia,cold,0.543,0.481,0.623,0.043,asymptotically independent
+Biograd,N Dalmatia,all,0.551,0.506,0.596,-0.014,asymptotically independent
+Biograd,N Dalmatia,cold,0.543,0.476,0.617,-0.014,asymptotically independent
+Sibenik,N Dalmatia,all,0.569,0.522,0.613,-0.065,asymptotically independent
+Sibenik,N Dalmatia,cold,0.553,0.495,0.631,-0.065,asymptotically independent
+Skradin,N Dalmatia,all,0.594,0.536,0.642,0.065,asymptotically independent
+Skradin,N Dalmatia,cold,0.603,0.534,0.679,0.065,asymptotically independent
+Split,C Dalmatia,all,0.587,0.543,0.635,0.057,asymptotically independent
+Split,C Dalmatia,cold,0.588,0.512,0.657,0.057,asymptotically independent
+Supetar,C Dalmatia,all,0.649,0.6,0.689,0.027,asymptotically independent
+Supetar,C Dalmatia,cold,0.597,0.531,0.666,0.027,asymptotically independent
+Hvar,C Dalmatia,all,0.571,0.535,0.608,0.059,asymptotically independent
+Hvar,C Dalmatia,cold,0.576,0.53,0.629,0.059,asymptotically independent
+Jelsa,C Dalmatia,all,0.586,0.544,0.64,0.036,asymptotically independent
+Jelsa,C Dalmatia,cold,0.559,0.494,0.619,0.036,asymptotically independent
+Komiza,C Dalmatia,all,0.553,0.498,0.611,0.073,asymptotically independent
+Komiza,C Dalmatia,cold,0.544,0.468,0.62,0.073,asymptotically independent
+Makarska,C Dalmatia,all,0.638,0.599,0.671,0.032,asymptotically independent
+Makarska,C Dalmatia,cold,0.589,0.529,0.656,0.032,asymptotically independent
+Korcula,S Dalmatia,all,0.566,0.519,0.624,0.044,asymptotically independent
+Korcula,S Dalmatia,cold,0.509,0.453,0.578,0.044,asymptotically independent
+Ploce,S Dalmatia,all,0.589,0.541,0.649,-0.046,asymptotically independent
+Ploce,S Dalmatia,cold,0.534,0.465,0.611,-0.046,asymptotically independent
+Dubrovnik,S Dalmatia,all,0.518,0.479,0.559,-0.069,asymptotically independent
+Dubrovnik,S Dalmatia,cold,0.488,0.446,0.544,-0.069,asymptotically independent
